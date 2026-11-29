@@ -418,7 +418,6 @@ Hansa Biopharma AB,3,4,6
 "HTA Co., Ltd.",3,6,6
 "Huabo Biopharm Co., Ltd.",3,1,6
 MedtronicNeuro,3,0,6
-"Mirador Therapeutics, Inc.",3,0,6
 "Newsoara Biopharma Co., Ltd.",3,2,6
 "Optos, PLC",3,0,6
 Pharvaris Netherlands B.V.,3,4,6
@@ -449,6 +448,7 @@ Lohmann & Rauscher,3,0,5
 "Lumicell, Inc.",3,1,5
 MBX Biosciences,3,1,5
 MeiraGTx Ocular UK Ltd,3,3,5
+"Mirador Therapeutics, Inc.",3,0,5
 Natureceuticals Sdn Bhd,3,4,5
 Orchard Therapeutics,3,2,5
 Pharmanutra S.p.a.,3,0,5
@@ -1137,7 +1137,6 @@ NEOS Surgery,2,0,3
 NeuroDerm Ltd.,2,1,3
 Neuronostics Ltd,2,0,3
 NEUROPHET,2,0,3
-Next Life Sciences,2,0,3
 "NiKang Therapeutics, Inc.",2,0,3
 Noema Pharma AG,2,1,3
 NovaResp Technologies Inc,2,0,3
@@ -1169,7 +1168,6 @@ Reunion Neuroscience Inc,2,0,3
 River 2 Renal Corp.,2,0,3
 "Rivus Pharmaceuticals, Inc.",2,0,3
 Sagimet Biosciences Inc.,2,1,3
-SciClone Pharmaceuticals,2,0,3
 Scitech Produtos Medicos SA,2,0,3
 "Septerna, Inc.",2,0,3
 "Shanghai Auzone Biological Technology Co., Ltd.",2,0,3
@@ -1666,6 +1664,7 @@ Neurosoft Bioelectronics SA,2,0,2
 Neurotech Pharmaceuticals,2,1,2
 Neurothera Labs Inc.,2,0,2
 Nexcella Inc.,2,1,2
+Next Life Sciences,2,0,2
 "NextPoint Therapeutics, Inc.",2,0,2
 "NGGT (Suzhou) Biotechnology Co., Ltd.",2,0,2
 "NKGen Biotech, Inc.",2,0,2
@@ -1779,6 +1778,7 @@ SC Medica,2,0,2
 ScandiBio Therapeutics AB,2,2,2
 SCG Cell Therapy Pte. Ltd.,2,0,2
 "Schrödinger, Inc.",2,0,2
+SciClone Pharmaceuticals,2,0,2
 "SciTech Development, Inc.",2,0,2
 Sciton,2,0,2
 Seaport Therapeutics,2,0,2
@@ -1988,7 +1988,6 @@ Citryll BV,1,0,4
 Dragonfly Therapeutics,1,0,4
 EIP Pharma Inc,1,0,4
 Emalex Biosciences Inc.,1,2,4
-Enterome,1,0,4
 ENTire Medical Ltd.,1,0,4
 Erbe Elektromedizin GmbH,1,0,4
 "Evidence-Based Practice Institute, Seattle, WA",1,0,4
@@ -2051,6 +2050,7 @@ Elevar Therapeutics,1,0,3
 Elixiron Immunotherapeutics Inc.,1,0,3
 "Endeavor Biomedicines, Inc.",1,0,3
 Enlivex Therapeutics Ltd.,1,0,3
+Enterome,1,0,3
 Enyo Pharma,1,0,3
 Essity Hygiene and Health AB,1,0,3
 ExoRNA Bioscience,1,0,3
@@ -2164,7 +2164,6 @@ AvenCell Europe GmbH,1,0,2
 "Averitas Pharma, Inc.",1,1,2
 Avvio Medical,1,0,2
 Axolotl Biologix,1,0,2
-Axon srl,1,0,2
 "Ayu, Inc.",1,0,2
 Azalea Vision,1,0,2
 Azitra Inc.,1,0,2
@@ -2805,6 +2804,7 @@ Axial Therapeutic Research,1,0,1
 Axiom Bioregistry,1,0,1
 "Axoft, Inc.",1,0,1
 Axomove,1,0,1
+Axon srl,1,0,1
 Axonis Therapeutics,1,0,1
 Axovia Therapeutics,1,0,1
 "AyuVis Research, Inc.",1,0,1
@@ -5308,13 +5308,12 @@ AI Labs Group S.L,0,0,7
 "Church & Dwight Company, Inc.",0,0,7
 "Mesoblast, Inc.",0,4,7
 Celularity Incorporated,0,0,6
-Engrail Therapeutics INC,0,0,6
 Nova Pneuma Inc.,0,0,6
 Nutraceutical Wellness Inc.,0,0,6
 OmniSolutions Laboratory Holdings Limited,0,0,6
-"Vitaflo International, Ltd",0,0,6
 "CalciMedica, Inc.",0,0,5
 Denovo Biopharma LLC,0,2,5
+Engrail Therapeutics INC,0,0,5
 Indivior Inc.,0,0,5
 "Inmune Bio, Inc.",0,1,5
 Intercept Pharmaceuticals,0,2,5
@@ -5402,7 +5401,6 @@ Otivio AS,0,0,3
 Owlstone Ltd,0,0,3
 Processa Pharmaceuticals,0,0,3
 "Qlaris Bio, Inc.",0,1,3
-"Qpex Biopharma, Inc.",0,0,3
 "Qure Healthcare, LLC",0,0,3
 Rallybio,0,0,3
 "ReGenTree, LLC",0,3,3
@@ -5418,6 +5416,7 @@ Soligenix,0,1,3
 "Transposon Therapeutics, Inc.",0,0,3
 "Tris Pharma, Inc.",0,2,3
 VBI Vaccines Inc.,0,0,3
+"Vitaflo International, Ltd",0,0,3
 Waymark,0,0,3
 "Werewolf Therapeutics, Inc.",0,0,3
 Zodiac Produtos Farmaceuticos S.A.,0,0,3
@@ -5426,7 +5425,6 @@ A. Vogel AG,0,1,2
 abdulmajeed hammadi,0,0,2
 Agyany Pharma LTD,0,0,2
 "Alachua Government Services, Inc.",0,1,2
-Albireo,0,1,2
 AM-Pharma,0,1,2
 "AMIpharm Co., Ltd.",0,1,2
 Amoneta Diagnostics SAS,0,0,2
@@ -5472,7 +5470,6 @@ Cue Biopharma,0,0,2
 CuraLife,0,0,2
 Cutis Medical Laser Clinics Pte Ltd,0,0,2
 Cybrexa Therapeutics,0,0,2
-Cytovation AS,0,0,2
 Dime Beauty Co.,0,0,2
 DongE E Jiao Coporation Limited,0,0,2
 "Elidah, Inc.",0,0,2
@@ -5550,6 +5547,7 @@ Pharmassist Ltd,0,0,2
 "Pleuran, s.r.o.",0,0,2
 Poppins,0,0,2
 Pulmocide Ltd,0,1,2
+"Qpex Biopharma, Inc.",0,0,2
 Quantum Aesthetics Cosmetics,0,0,2
 Quince Therapeutics S.p.A.,0,2,2
 Radionetics Oncology,0,0,2
@@ -5622,6 +5620,7 @@ Akesobio Australia Pty Ltd,0,0,1
 "Akita Biosciences, Inc.",0,0,1
 AL-S Pharma,0,0,1
 Alar Pharmaceuticals Inc.,0,0,1
+Albireo,0,0,1
 "Algiamed Technologies USA, Inc.",0,0,1
 Alife Health,0,0,1
 "All Health, Inc.",0,0,1
@@ -5677,7 +5676,6 @@ Atreon Orthopedics,0,0,1
 AudioCure Pharma GmbH,0,0,1
 Aura,0,0,1
 Aurealis Oy,0,0,1
-Aurobac Therapeutics SAS,0,0,1
 "Auspex Pharmaceuticals, Inc.",0,1,1
 "Avalo Therapeutics, Inc.",0,0,1
 "Aviceda Therapeutics, Inc.",0,0,1
@@ -5740,7 +5738,6 @@ Calm and Sense Technologies LLC,0,0,1
 "Cannabis Science Innovations, LLC",0,0,1
 Cantargia AB,0,0,1
 Capturin Distribution B.V.,0,0,1
-Carmot Australia First Pty Ltd,0,0,1
 Catalyst OrthoScience,0,0,1
 Cellerys AG,0,0,1
 CellTrans Inc.,0,1,1
@@ -5796,6 +5793,7 @@ Cynata Therapeutics Limited,0,0,1
 Cyto Therapeutics Pty Limited,0,0,1
 Cytoki Pharma,0,0,1
 Cytonics Corporation,0,0,1
+Cytovation AS,0,0,1
 "Dasan Pharmaceutical Co., Ltd.",0,0,1
 Datum Dental LTD,0,0,1
 Daxxin AB,0,0,1
@@ -5808,7 +5806,6 @@ Diamond Therapeutics Inc.,0,0,1
 Diana SAS,0,0,1
 Diasome Pharmaceuticals,0,0,1
 Dilemma Solutions S.L.,0,0,1
-Disera Tıbbi Cihazlar Lojistik Sanayi ve Ticaret A.Ş,0,0,1
 DMF Medical Incorporated,0,0,1
 Domain Therapeutics SA,0,0,1
 Dong-A Pharmaceutical,0,0,1
@@ -5825,7 +5822,6 @@ Elucid Bioimaging Inc.,0,0,1
 Endovascular Engineering,0,0,1
 Ennogen Healthcare Limited,0,0,1
 Entera Bio Ltd.,0,0,1
-Enterprise Therapeutics Ltd,0,0,1
 Entos Pharmaceuticals Inc.,0,0,1
 EP Plus Group Sdn Bhd,0,0,1
 "EQRx, Inc.",0,0,1
@@ -5953,7 +5949,6 @@ Io Therapeutics,0,0,1
 iOmx Therapeutics AG,0,0,1
 IPERF SAS,0,0,1
 "Ivantis, Inc.",0,0,1
-Jaime Marino,0,0,1
 Jamp Pharma Corporation,0,0,1
 Ji Xing Pharmaceuticals Australia Pty Ltd,0,0,1
 "Jianersheng (Zhuhai) Pharmaceutical Technology Co., Ltd.",0,0,1
@@ -6042,7 +6037,6 @@ Medi-Tate Ltd.,0,0,1
 Medice Arzneimittel Pütter GmbH & Co KG,0,0,1
 Medicontur Medical Engineering Ltd,0,0,1
 Medicrea International,0,0,1
-Medisol Development Kft.,0,0,1
 Medivis SRL,0,0,1
 Medtechtomarket Consulting Ltd,0,0,1
 MedTrace Pharma A/S,0,1,1
@@ -6391,7 +6385,6 @@ Yellow Jersey Therapeutics AG,0,0,1
 Yellowbird Diagnostics Inc,0,0,1
 Zeria Pharmaceutical,0,1,1
 Zevra Therapeutics,0,0,1
-"Zhejiang Huahai Pharmaceutical Co., Ltd.",0,1,1
 "Zhejiang Raytone Bioscience Co.,Ltd",0,0,1
 "Zhejiang Yuejia Pharmaceuticals Co., Ltd.",0,0,1
 "ZOLL Circulation, Inc., USA",0,0,1
