@@ -3,10 +3,10 @@ Beijing Biotech,32,0,32
 Research Inc,24,0,25
 "Wecare Probiotics Co., Ltd.",21,0,38
 EMS,14,19,20
+"Xiamen Amoytop Biotech Co., Ltd.",14,3,16
 "Genrix (Shanghai) Biopharmaceutical Co., Ltd.",14,4,15
 Shanghai Institute Of Biological Products,14,1,15
 "Nanjing Leads Biolabs Co.,Ltd",13,1,17
-"Xiamen Amoytop Biotech Co., Ltd.",13,3,15
 Genfleet Therapeutics (Shanghai) Inc.,13,3,13
 "Shanghai Huaota Biopharmaceutical Co., Ltd.",12,3,15
 "Ausper Biopharma Co., Ltd.",12,1,14
@@ -24,6 +24,7 @@ Longbio Pharma,9,2,14
 "Beijing QL Biopharmaceutical Co.,Ltd",9,1,12
 "InxMed (Shanghai) Co., Ltd.",9,1,11
 InSilico Medicine Hong Kong Limited,9,1,10
+"Shenzhen Core Medical Technology CO.,LTD.",9,0,10
 "Hebei Senlang Biotechnology Inc., Ltd.",9,0,9
 Onconic Therapeutics Inc.,9,4,9
 "Shenzhen TargetRx Co., Ltd.",9,2,9
@@ -35,7 +36,6 @@ Biotheus Inc.,8,2,10
 "OncoC4, Inc.",8,2,9
 "Shanghai Argo Biopharmaceutical Co., Ltd.",8,0,9
 "Shanghai Cell Therapy Group Co.,Ltd",8,0,9
-"Shenzhen Core Medical Technology CO.,LTD.",8,0,9
 "Guangzhou Patronus Biotech Co., Ltd.",8,1,8
 "Jiangxi Kvvit Pharmaceutical Co., Ltd.",8,3,8
 "Nuwacell Biotechnologies Co., Ltd.",8,0,8
@@ -58,6 +58,7 @@ Excyte Biopharma Ltd,7,0,7
 "Hangzhou DAC Biotechnology Co., Ltd.",7,0,7
 "Helixon Biotechnology (Suzhou) Co., Ltd",7,0,7
 "Hrain Biotechnology Co., Ltd.",7,0,7
+"iRegene Therapeutics Co., Ltd.",7,0,7
 Multitude Therapeutics Inc.,7,1,7
 "TransThera Sciences (Nanjing), Inc.",7,2,7
 "Tyra Biosciences, Inc",7,0,7
@@ -81,6 +82,7 @@ bioLytical Laboratories,6,0,6
 "Chengdu Kangnuoxing Biopharma,Inc.",6,2,6
 "Chengdu Origen Biotechnology Co., Ltd.",6,0,6
 "Convalife (Shanghai) Co., Ltd.",6,0,6
+"DiproBio (Shanghai) Co., Ltd.",6,0,6
 "Guangdong ProCapZoom Biosciences Co., Ltd.",6,0,6
 Guangzhou Jiayin Biotech Ltd,6,0,6
 "Guangzhou JOYO Pharma Co., Ltd",6,3,6
@@ -88,7 +90,6 @@ Guangzhou Jiayin Biotech Ltd,6,0,6
 "Hangzhou Valgen Medtech Co., Ltd",6,0,6
 "Innostellar Biotherapeutics Co.,Ltd",6,2,6
 InnovStone Therapeutics Limited,6,0,6
-"iRegene Therapeutics Co., Ltd.",6,0,6
 "Jiangsu Famous Medical Technology Co., Ltd.",6,1,6
 "Newish Biotech (Wuxi) Co., Ltd.",6,0,6
 "Shanghai Bluesail Boyuan Medical Technology Co., Ltd.",6,0,6
@@ -112,16 +113,15 @@ Unilever R&D,5,0,7
 "D3 Bio (Wuxi) Co., Ltd",5,0,6
 Eccogene,5,0,6
 "Ever Supreme Bio Technology Co., Ltd.",5,0,6
+"Fujian Akeylink Biotechnology Co., Ltd.",5,2,6
 "Haihe Biopharma Co., Ltd.",5,0,6
 Ribocure Pharmaceuticals AB,5,0,6
 "Staidson (Beijing) Biopharmaceuticals Co., Ltd",5,2,6
 "Beijing Geekgene Technology Co., LTD",5,0,5
 "Beijing Konruns Pharmaceutical Co., Ltd.",5,1,5
 CellinCells,5,0,5
-"DiproBio (Shanghai) Co., Ltd.",5,0,5
 Enliven Therapeutics,5,1,5
 Fortvita Biologics (USA)Inc.,5,0,5
-"Fujian Akeylink Biotechnology Co., Ltd.",5,2,5
 "FutureGen Biopharmaceutical (Beijing) Co., Ltd",5,2,5
 "GI Innovation, Inc.",5,0,5
 "Grand Theravac Life Sciences (Nanjing) Co., Ltd.",5,1,5
@@ -240,6 +240,7 @@ AP Biosciences Inc.,4,0,4
 "Barron Associates, Inc.",4,0,4
 "Beijing Airdoc Technology Co., Ltd.",4,0,4
 Beijing Union Pharmaceutical Factory Ltd,4,2,4
+"Beijing Xunsheng Biomedical Research Co., Ltd.",4,0,4
 Bellicum Pharmaceuticals,4,0,4
 BeyondBio Inc.,4,0,4
 "Bio-Path Holdings, Inc.",4,0,4
@@ -247,6 +248,7 @@ BeyondBio Inc.,4,0,4
 "Biodesix, Inc.",4,0,4
 Biogenea Pharmaceuticals Ltd.,4,0,4
 "Biokin (Shanghai) Biopharmaceutical Co., Ltd.",4,1,4
+"Biotyx Medical (Shenzhen) Co., Ltd.",4,0,4
 Can-Fite BioPharma,4,2,4
 CanariaBio Inc.,4,1,4
 CardioFocus,4,0,4
@@ -315,7 +317,6 @@ Otto Bock Healthcare Products GmbH,4,0,4
 Paragonix Technologies,4,0,4
 "Prime Medicine, Inc.",4,0,4
 Protara Therapeutics,4,2,4
-Quanta Medical,4,0,4
 Quoin Pharmaceuticals,4,4,4
 "Ranok Therapeutics (Hangzhou) Co., Ltd.",4,0,4
 "Renalytix AI, Inc.",4,0,4
@@ -358,7 +359,7 @@ Venus MedTech (HangZhou) Inc.,4,0,4
 Verrica Pharmaceuticals Inc.,4,3,4
 "Wayshine Biopharm, Inc.",4,1,4
 Tanabe Pharma Corporation,3,60,90
-Sonova AG,3,0,12
+Sonova AG,3,0,13
 BackBeat Medical Inc,3,0,10
 BioCryst Pharmaceuticals,3,4,10
 "Klein Buendel, Inc.",3,0,10
@@ -370,7 +371,6 @@ ProofPilot,3,0,9
 "Shanghai Ark Biopharmaceutical Co., Ltd.",3,4,9
 Bonafide Health,3,0,8
 Carl Zeiss Meditec AG,3,0,8
-Danone Global Research & Innovation Center,3,0,8
 Distalmotion SA,3,0,8
 "HUINNO Co., Ltd",3,0,8
 Kenvue Brands LLC,3,1,8
@@ -465,7 +465,6 @@ Antev Ltd.,3,0,4
 Apple Inc.,3,0,4
 "Apreo Health, Inc.",3,0,4
 Aptitude Medical Systems,3,0,4
-"Beijing Bio-Targeting Therapeutics Technology Co., Ltd",3,0,4
 "Beijing Sungen Biomedical Technology Co., Ltd",3,0,4
 Berlin Heals GmbH,3,0,4
 "BioCardia, Inc.",3,0,4
@@ -571,7 +570,6 @@ AGO Research GmbH,3,0,3
 "Aktis Oncology, Inc.",3,0,3
 Alentis Therapeutics AG,3,0,3
 "Alkeus Pharmaceuticals, Inc.",3,1,3
-All4Cure,3,0,3
 Allotera Therapeutics,3,0,3
 ALPFA Medical,3,0,3
 Amber Implants B.V.,3,0,3
@@ -592,13 +590,12 @@ Avalyn Pharma Inc.,3,0,3
 Aymes International Limited,3,0,3
 Beeline Medicines Corporation,3,1,3
 "Beijing Anlong Biopharmaceutical Co., Ltd.",3,0,3
+"Beijing Bio-Targeting Therapeutics Technology Co., Ltd",3,0,3
 Beijing Scitech-Mq Pharmaceuticals Limited,3,0,3
-"Beijing Xunsheng Biomedical Research Co., Ltd.",3,0,3
 Bentley InnoMed GmbH,3,0,3
 Bharat Biotech International Limited,3,2,3
 Bicara Therapeutics,3,1,3
 Biotroy Therapeutics,3,0,3
-"Biotyx Medical (Shenzhen) Co., Ltd.",3,0,3
 "Bisirna Therapeutics (Suzhou) Co., Ltd.",3,1,3
 BlueRock Therapeutics,3,1,3
 "BOE Technology Group Co., Ltd.",3,0,3
@@ -768,6 +765,7 @@ ProVerum Medical,3,0,3
 "Puma Biotechnology, Inc.",3,0,3
 "Pyrotech Therapeutics, Inc.",3,0,3
 "Pyxis Oncology, Inc",3,0,3
+Quanta Medical,3,0,3
 Quanta Therapeutics,3,0,3
 Quell Therapeutics Limited,3,0,3
 R3 Stem Cell,3,0,3
@@ -875,8 +873,10 @@ Nakhia Impex LLC,2,0,13
 Apsen Farmaceutica S.A.,2,6,12
 Aerin Medical,2,0,9
 "NuScience Medical Biologics, LLC",2,0,9
+Danone Global Research & Innovation Center,2,0,8
 GenSight Biologics,2,4,8
 Posit Science Corporation,2,0,8
+Revision Skincare,2,0,8
 Vedic Lifesciences Pvt. Ltd.,2,0,8
 Applied Science & Performance Institute,2,0,7
 Biomea Fusion Inc.,2,0,7
@@ -893,7 +893,6 @@ Cellution Biologics,2,0,6
 Ceragem Clinical Inc.,2,0,6
 "Danone Asia Pacific Holdings Pte, Ltd.",2,0,6
 DJO UK Ltd,2,0,6
-IVIEW Therapeutics Inc.,2,0,6
 "Koya Medical, Inc.",2,0,6
 Latigo Biotherapeutics,2,0,6
 LimmaTech Biologics AG,2,0,6
@@ -915,11 +914,13 @@ Erchonia Corporation,2,0,5
 Firstkind Ltd,2,0,5
 Genfit,2,0,5
 Global D,2,0,5
+Guerbet,2,3,5
 "Hanlim Pharm. Co., Ltd.",2,2,5
 Hope Biosciences Research Foundation,2,0,5
 Imugene Limited,2,0,5
 Innate Pharma,2,0,5
 Invibio Ltd,2,0,5
+IVIEW Therapeutics Inc.,2,0,5
 Mapi Pharma Ltd.,2,1,5
 Mastelli S.r.l,2,0,5
 "Medprin Regenerative Medical Technologies Co., Ltd.",2,4,5
@@ -970,7 +971,6 @@ Freya Biosciences ApS,2,0,4
 "Glycomine, Inc.",2,1,4
 "Good Molecules, LLC",2,1,4
 "GuangZhou Cellgenes Biotechnology Co., Ltd.",2,0,4
-Guerbet,2,3,4
 "Halia Therapeutics, Inc.",2,0,4
 "Hangzhou Hanx Biopharmaceuticals, Ltd.",2,0,4
 "Hangzhou PhecdaMed Co., Ltd.",2,1,4
@@ -988,8 +988,10 @@ Persephone Biosciences,2,0,4
 "Portal Therapeutics, Inc.",2,1,4
 ReCode Therapeutics,2,0,4
 "ReFlow Medical, Inc.",2,0,4
+"Reinovax Biologics Co., LTD",2,1,4
 "Relmada Therapeutics, Inc.",2,3,4
 Rovi Pharmaceuticals Laboratories,2,1,4
+Sanguine Biosciences,2,0,4
 SCF Pharma,2,0,4
 Science Corporation,2,0,4
 Sebela Women's Health Inc.,2,2,4
@@ -1011,12 +1013,12 @@ Adagene Inc,2,0,3
 ADC Therapeutics S.A.,2,1,3
 Aether Tech S.L.,2,0,3
 AgelessRx,2,2,3
-Air Liquide Healthcare Spain,2,0,3
 "Alpha Biopharma (Jiangsu) Co., Ltd.",2,0,3
 "Alzamend Neuro, Inc.",2,0,3
 Amway (China) R&D Center,2,0,3
 "Ancora Heart, Inc.",2,0,3
 "Ankyra Therapeutics, Inc",2,0,3
+"AnnJi Pharmaceutical Co., Ltd.",2,1,3
 AnX Robotica Corp.,2,0,3
 Applied Food Sciences Inc.,2,0,3
 "Aqua Therapeutics, Inc.",2,0,3
@@ -1058,6 +1060,7 @@ Cumberland Pharmaceuticals,2,0,3
 "Curis, Inc.",2,0,3
 "CytoSorbents, Inc",2,0,3
 "DALIM TISSEN Co., Ltd.",2,0,3
+Desentum Oy,2,0,3
 DR Healthcare - biotexia,2,0,3
 Dr. F. Köhler Chemie GmbH,2,1,3
 "E-nitiate Biopharmaceuticals (Hangzhou) Co., Ltd.",2,1,3
@@ -1075,7 +1078,6 @@ Genelux Corporation,2,1,3
 "Genprex, Inc.",2,0,3
 "Gentuity, LLC",2,0,3
 Harrow Inc,2,1,3
-HemoCept Inc.,2,0,3
 HiDO Technologies,2,0,3
 "Hinge Health, Inc",2,0,3
 HitGen Inc.,2,0,3
@@ -1215,10 +1217,12 @@ Adcentrx Therapeutics,2,0,2
 Adraxe Corp.,2,0,2
 Advanced NanoTherapies,2,0,2
 "Aimei Vacin BioPharm (Zhejiang) Co., Ltd.",2,1,2
+Air Liquide Healthcare Spain,2,0,2
 Akcea Therapeutics,2,0,2
 Alebund Pharmaceuticals,2,1,2
 Alessa Therapeutics Inc.,2,0,2
 Alimera Sciences,2,0,2
+All4Cure,2,0,2
 "Alleviant Medical, Inc.",2,0,2
 Allurion Technologies,2,0,2
 "Alpheus Medical, Inc.",2,0,2
@@ -1481,10 +1485,12 @@ Heart Input Output Inc,2,0,2
 Heidelberg Engineering GmbH,2,0,2
 Hemanext,2,0,2
 Hemay Pharmaceutical PTY. LTD.,2,0,2
+HemoCept Inc.,2,0,2
 HemoSonics LLC,2,0,2
 Herbarium Laboratorio Botanico Ltda,2,0,2
 Herrick Medical LLC,2,0,2
 "Hexin (Suzhou) Pharmaceutical Technology Co., Ltd",2,0,2
+Hexiris Inc,2,0,2
 "Hexun Biosciences Co., LTD.",2,0,2
 HiFiBiO Therapeutics,2,0,2
 Hikma Pharmaceuticals LLC,2,0,2
@@ -1561,7 +1567,6 @@ Kubota Vision Inc.,2,0,2
 Kyntra Bio,2,1,2
 Laboratoires BIOTIC Phocea,2,0,2
 Laboratoires URGO,2,0,2
-Laboratorio Elea Phoenix S.A.,2,2,2
 "Lactomason Co., Ltd.",2,0,2
 Lakewood-Amedex Inc,2,0,2
 Laminar Pharmaceuticals,2,1,2
@@ -1695,6 +1700,7 @@ Paradigm Therapeutics,2,2,2
 "ParVation Therapeutics, Inc.",2,0,2
 Pasithea Therapeutics Corp.,2,0,2
 "Pell Bio-Med Technology Co., Ltd.",2,0,2
+Pendulum Therapeutics,2,0,2
 "PeproMene Bio, Inc.",2,0,2
 "Perceive Biotherapeutics, Inc.",2,0,2
 Perelel Inc.,2,0,2
@@ -1922,7 +1928,7 @@ Zhejiang Hisun Pharmaceutical Co. Ltd.,2,0,2
 "Zhuhai Yufan Biotechnologies Co., Ltd",2,0,2
 ZSky Biotech Inc,2,0,2
 Zura Bio Inc,2,0,2
-Heron Therapeutics,1,6,25
+Heron Therapeutics,1,6,26
 LumiraDx UK Limited,1,0,17
 BioXcel Therapeutics Inc,1,5,15
 Clinique Ovo,1,0,10
@@ -1934,7 +1940,6 @@ Accexible,1,0,8
 Glycyx Therapeutics,1,0,8
 Implicit Bioscience,1,0,8
 Dexa Medica Group,1,5,7
-Revision Skincare,1,0,7
 USMARI Research & Innovation Centre,1,0,7
 "Aldeyra Therapeutics, Inc.",1,3,6
 Cinclus Pharma Holding AB,1,2,6
@@ -1981,7 +1986,6 @@ FemPulse Corporation,1,0,4
 Geistlich Pharma AG,1,0,4
 Gyroscope Therapeutics Limited,1,0,4
 Haag-Streit AG,1,0,4
-Helsinn Healthcare SA,1,2,4
 "Hoya Surgical Optics, Inc.",1,0,4
 Inovio Pharmaceuticals,1,0,4
 Integrative Research Laboratories AB,1,0,4
@@ -1995,7 +1999,6 @@ Lyvgen Biopharma Holdings Limited,1,0,4
 "Outcome Referrals, Inc.",1,0,4
 "Outlook Therapeutics, Inc.",1,4,4
 "Pliant Therapeutics, Inc.",1,0,4
-"Reinovax Biologics Co., LTD",1,1,4
 SafeHeal Inc,1,0,4
 Shaklee Corporation,1,0,4
 SIFI SpA,1,0,4
@@ -2043,6 +2046,7 @@ ExoRNA Bioscience,1,0,3
 FEMPHARMA Kft.,1,0,3
 Fertypharm,1,0,3
 GenieBiome Limited,1,0,3
+Helsinn Healthcare SA,1,2,3
 Hoskinson Health and Wellness Clinic,1,0,3
 IceCure Medical Ltd.,1,0,3
 "Idience Co., Ltd.",1,0,3
@@ -2071,7 +2075,6 @@ PharmAbcine,1,0,3
 Rapid Medical,1,0,3
 Retension Pharmaceuticals. Inc.,1,0,3
 Rob Surgical Systems S.L.,1,0,3
-Sanguine Biosciences,1,0,3
 Santhera Pharmaceuticals,1,0,3
 Sedana Medical,1,3,3
 Serum Life Science Europe GmbH,1,1,3
@@ -2133,7 +2136,6 @@ AnaCardio AB,1,0,2
 Anebulo Pharmaceuticals,1,0,2
 Angitia Biopharmaceuticals,1,1,2
 Angitia Incorporated Limited,1,0,2
-"AnnJi Pharmaceutical Co., Ltd.",1,0,2
 "Aperta Biosciences, LLC",1,0,2
 Aprea Therapeutics,1,0,2
 Aptissen SA,1,0,2
@@ -2214,7 +2216,6 @@ DEBx Medical B.V.,1,0,2
 Deepsonbio,1,0,2
 Deka Research and Development,1,0,2
 "Delta-Fly Pharma, Inc.",1,1,2
-Desentum Oy,1,0,2
 Designs for Health,1,0,2
 DiaMedica Therapeutics Inc,1,1,2
 Diamyd Medical AB,1,1,2
@@ -3077,6 +3078,7 @@ Cheers Health,1,0,1
 "Chengdu Cynogen Bio-pharmaceutical Tech. Co., Ltd.",1,0,1
 "Chengdu FenDi Pharmaceutical Co., Ltd.",1,0,1
 "Chengdu Qingshan Likang Pharmaceutical Co., Ltd",1,0,1
+"Chengdu Rayee Biotechnology Co., Ltd.",1,0,1
 Chengdu Silara Meditech Inc.,1,0,1
 "Chengdu StarRay Therapeutics Co., Ltd",1,0,1
 "CHFDX,Inc.",1,0,1
@@ -3195,7 +3197,6 @@ Damora Therapeutics,1,0,1
 Dasher Neuroscience Inc.,1,0,1
 "Data Yakka, Inc.",1,0,1
 David McVay,1,0,1
-DeCell Technologies Inc.,1,0,1
 Dedienne Sante S.A.S.,1,0,1
 DeepTrace Technologies S.r.l.,1,0,1
 Deepull Diagnostics S.L.,1,0,1
@@ -3320,6 +3321,7 @@ Elumn8 Medical,1,0,1
 Elutia Inc.,1,0,1
 Elypta,1,0,1
 Embobio Medical,1,0,1
+Emboline,1,0,1
 Emerald Clinical Inc.,1,0,1
 Emercell SAS,1,0,1
 Emmecell,1,0,1
@@ -3415,6 +3417,7 @@ EyeD Pharma,1,0,1
 Eyestem Research Pvt. Ltd.,1,0,1
 F Care Systems NV,1,0,1
 Farmoquimica S.A.,1,0,1
+Farow NV,1,0,1
 FASTEN,1,0,1
 FastWave Medical,1,0,1
 FB Vision S.p.A,1,0,1
@@ -3554,6 +3557,7 @@ GYNOV,1,0,1
 GyroGear Ltd,1,0,1
 H'ability,1,0,1
 Haermonics BV,1,0,1
+"Haikou Cycas Biotechnology Co.,Ltd",1,0,1
 Half Moon Medical,1,0,1
 Hallura Ltd.,1,0,1
 Hamilton Medical AG,1,0,1
@@ -3602,7 +3606,6 @@ Hercules,1,0,1
 HeroSupport SA,1,0,1
 Heuristik Technologies SL,1,0,1
 "Hexaell Biotech Co., Ltd.",1,0,1
-Hexiris Inc,1,0,1
 "HiberCell, Inc.",1,0,1
 Highlight Therapeutics,1,0,1
 Highlightll Pharmaceutical (USA) LLC,1,0,1
@@ -3613,11 +3616,9 @@ Hillcrest,1,0,1
 HillMed Inc.,1,0,1
 Hiya Health,1,0,1
 "Holobiome, Inc.",1,0,1
-"Homology Medicines, Inc",1,0,1
 Hong Kong Sanatorium & Hospital,1,0,1
 "HongKong Curegene Innovation Co., Limited",1,0,1
 HONYA Medical Co Ltd,1,0,1
-Honya Medical Inc,1,0,1
 "Hope Care, S.A",1,0,1
 Hopec Pharma,1,0,1
 Horizon Surgical Systems Inc.,1,0,1
@@ -3680,7 +3681,6 @@ IMMUNOe Research Centers,1,0,1
 ImmVirx Pty Ltd,1,0,1
 "Implantcast North America, LLC",1,0,1
 ImStem Biotechnology,1,0,1
-Imvax,1,0,1
 In8bio Inc.,1,0,1
 Incyclix Bio,1,0,1
 "Indapta Therapeutics, INC.",1,0,1
@@ -3740,6 +3740,7 @@ Invenio Imaging Inc.,1,0,1
 iPremom,1,0,1
 iQure Australia Pty Ltd,1,0,1
 "Iridium Medical Technology Co., Ltd.",1,0,1
+ISDIN,1,0,1
 Isofol Medical AB,1,0,1
 "iSono Health, Inc.",1,0,1
 iSpecimen Inc,1,0,1
@@ -3846,6 +3847,7 @@ Laboratoires Expanscience S.A.,1,0,1
 Laboratoires Quinton International S.L.,1,0,1
 Laboratoires RIVADIS,1,0,1
 Laboratoires Vivacy,1,0,1
+Laboratorio Elea Phoenix S.A.,1,1,1
 Laboratorio Farmaceutico SIT srl,1,0,1
 LABORATORIOS INDUFAR,1,0,1
 Laboratorios LETI S.A.V.,1,0,1
@@ -3940,6 +3942,7 @@ MabQuest SA,1,0,1
 "Mabscale, LLC",1,1,1
 Machine and Human Interaction,1,0,1
 "Macro Biologics, Inc.",1,0,1
+"magAssist,Inc. US",1,0,1
 Mage Biologics,1,0,1
 Magellan Stem Cells,1,1,1
 Magentiq Eye LTD,1,0,1
@@ -3981,9 +3984,9 @@ Medira GmbH,1,0,1
 Medley Therapeutics,1,0,1
 Medneon,1,0,1
 Medolution Ltd.,1,0,1
-MedRegen LLC,1,0,1
 "MedShape, Inc",1,0,1
 "Medsyn Biopharma, LLC",1,0,1
+"Medsys AI, SL",1,0,1
 Medtecx Co Ltd.,1,0,1
 MedVasc AB,1,0,1
 Megalabs,1,1,1
@@ -4402,7 +4405,6 @@ PEACHES BIOTECH,1,0,1
 PECA Labs,1,0,1
 PediaStent LLC,1,0,1
 Peel Therapeutics Inc,1,0,1
-Pendulum Therapeutics,1,0,1
 Peptilogics,1,1,1
 Peptinov SAS,1,0,1
 Peptomyc S.L.,1,0,1
@@ -5292,7 +5294,6 @@ Carebot s.r.o.,0,0,4
 CID S.p.A.,0,0,4
 "EIT Pharma, Inc.",0,0,4
 EpiEndo Pharmaceuticals,0,0,4
-Fulcrum Therapeutics,0,0,4
 "Instituto Grifols, S.A.",0,3,4
 "Invirsa, Inc.",0,0,4
 Love Wellness,0,0,4
@@ -5334,6 +5335,7 @@ CureVac,0,0,3
 "Embera NeuroTherapeutics, Inc.",0,0,3
 Enimmune Corporation,0,1,3
 "EnliTISA (Shanghai) Pharmaceutical Co., Ltd.",0,0,3
+Fulcrum Therapeutics,0,0,3
 "Guangdong Longchuangji Pharmaceutical Co., Ltd.",0,1,3
 Huinno AIM,0,0,3
 Hutchison Medipharma Limited,0,1,3
@@ -5348,6 +5350,7 @@ J2H Biotech,0,0,3
 "Kine Sciences Co., Ltd.",0,0,3
 "Kintsugi Mindful Wellness, Inc.",0,0,3
 Knoa Pharma LLC,0,0,3
+Minneamrita Therapeutics LLC,0,0,3
 NeoImmuneTech,0,0,3
 NeuroQore Inc.,0,0,3
 NewLink Genetics Corporation,0,0,3
@@ -5355,6 +5358,7 @@ NewLink Genetics Corporation,0,0,3
 NodThera Ltd. (a Rezera company),0,0,3
 Otivio AS,0,0,3
 Owlstone Ltd,0,0,3
+Pharmacyclics LLC.,0,1,3
 Processa Pharmaceuticals,0,0,3
 "Qlaris Bio, Inc.",0,1,3
 "Qure Healthcare, LLC",0,0,3
@@ -5500,7 +5504,6 @@ Osivax,0,0,2
 "Pathway Medtech, LLC.",0,0,2
 Perfect Care Distribution,0,0,2
 "Perfuse Therapeutics, Inc.",0,0,2
-Pharmacyclics LLC.,0,1,2
 Pharmassist Ltd,0,0,2
 "Pleuran, s.r.o.",0,0,2
 Poppins,0,0,2
@@ -5581,6 +5584,7 @@ Akesobio Australia Pty Ltd,0,0,1
 AL-S Pharma,0,0,1
 Alar Pharmaceuticals Inc.,0,0,1
 Albireo,0,0,1
+Aleva Neurotherapeutics SA,0,0,1
 "Algiamed Technologies USA, Inc.",0,0,1
 Alife Health,0,0,1
 "All Health, Inc.",0,0,1
@@ -5824,7 +5828,6 @@ Genomics PLC,0,0,1
 Genosco Inc.,0,0,1
 "GenVivo, Inc.",0,0,1
 "Genzada Pharmaceuticals USA, Inc.",0,0,1
-"Georg Nilius, Prof DR med",0,0,1
 Gerrish MedEsthetics,0,0,1
 Gilgamesh Pharmaceuticals,0,0,1
 Gisens Biotech,0,0,1
@@ -5878,6 +5881,7 @@ ImmunOs Therapeutics AG,0,0,1
 Immuron Ltd.,0,0,1
 "Impactiv, Inc.",0,0,1
 Imperial Brands PLC,0,0,1
+Imvax,0,0,1
 Incendia Therapeutics,0,0,1
 Incisive Technologies Pty Ltd,0,0,1
 Indication Bioscience LLC,0,0,1
@@ -5946,7 +5950,6 @@ Laboratorios Pisa S.A. de C.V.,0,0,1
 Laboratorios Richmond S.A.C.I.F.,0,1,1
 Labrha,0,0,1
 Lady Technologies Inc,0,0,1
-Larena SAS,0,0,1
 Lassen Therapeutics Inc.,0,0,1
 Laurent Pharmaceuticals Inc.,0,1,1
 Leberstiftungs-GmbH Deutschland,0,0,1
@@ -6021,7 +6024,6 @@ Miromatrix Medical Inc.,0,0,1
 "MIS Implant Technologies, Ltd",0,0,1
 Mitocholine Ltd,0,0,1
 "Molecular Targeting Technologies, Inc.",0,0,1
-Momentum Data,0,0,1
 "Moonlight Therapeutics, Inc.",0,0,1
 Muse Nutrition Ltd,0,0,1
 Mycotech Pharma AS,0,0,1
@@ -6054,6 +6056,7 @@ Neuro Group XR Inc.,0,0,1
 NeuroAEye LLC,0,0,1
 NeuroBrave ltd.,0,0,1
 Neuroelectrics Corporation,0,0,1
+"Neurogastrx, Inc.",0,0,1
 Neurogrin Inc.,0,0,1
 neuroloop GmbH,0,0,1
 Neuropix,0,0,1
@@ -6191,6 +6194,7 @@ Ryan Dackor,0,0,1
 SACIMEX,0,0,1
 Sacsh,0,0,1
 "SamA Pharmaceutical Co., Ltd",0,0,1
+"Samil Pharmaceutical Co., Ltd.",0,0,1
 Samson Clinical Operations Pty Ltd,0,1,1
 Sana Health,0,0,1
 Sanotize Research and Development corp.,0,0,1
