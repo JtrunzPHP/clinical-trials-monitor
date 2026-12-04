@@ -1,9 +1,9 @@
 {
-  "lastRun": "2026-12-03T05:52:29.832Z",
-  "processed": 1500,
-  "remainingAfterRun": 12139,
-  "errors": 0,
-  "calls": 1530,
-  "collected": 2976,
-  "total": 13672
+  "lastRun": "2026-12-04T06:33:23.745Z",
+  "processed": 664,
+  "remainingAfterRun": 12134,
+  "errors": 836,
+  "calls": 1509,
+  "collected": 2972,
+  "total": 13666
 }
