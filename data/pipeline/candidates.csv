@@ -18,7 +18,7 @@ Juventas Cell Therapy Ltd.,11,0,11
 "Sichuan Huiyu Pharmaceutical Co., Ltd",10,0,12
 Hubei Bio-Pharmaceutical Industrial Technological Institute Inc.,10,0,10
 "Nanjing IASO Biotechnology Co., Ltd.",10,1,10
-Longbio Pharma,9,2,14
+Longbio Pharma,9,2,13
 "Beijing QL Biopharmaceutical Co.,Ltd",9,1,11
 "Beijing Tide Pharmaceutical Co., Ltd",9,2,11
 "InxMed (Shanghai) Co., Ltd.",9,1,11
@@ -405,7 +405,6 @@ Suven Life Sciences Limited,3,2,6
 "Syndeio Biosciences, Inc",3,0,6
 Transcend Therapeutics,3,3,6
 "Traws Pharma, Inc.",3,0,6
-Acorn Biolabs Inc.,3,0,5
 "Aptabio Therapeutics, Inc.",3,0,5
 Attovia Therapeutics Inc,3,0,5
 BioLab Holdings,3,0,5
@@ -431,7 +430,6 @@ Magnetic Tides,3,0,5
 MBX Biosciences,3,1,5
 MeiraGTx Ocular UK Ltd,3,3,5
 "Mirador Therapeutics, Inc.",3,0,5
-Natureceuticals Sdn Bhd,3,4,5
 Pharmanutra S.p.a.,3,0,5
 Polaris Group,3,2,5
 Prestige Biopharma Limited,3,1,5
@@ -450,6 +448,7 @@ UroGen Pharma Ltd.,3,3,5
 "VisionCare, Inc.",3,0,5
 Zhejiang Wenda Pharma Technology LTD.,3,1,5
 "Acepodia Biotech, Inc.",3,0,4
+Acorn Biolabs Inc.,3,0,4
 "Acotec Scientific Co., Ltd",3,0,4
 Advanced Accelerator Applications,3,1,4
 Agomab Spain S.L.U.,3,0,4
@@ -511,6 +510,7 @@ MarsiBionics,3,0,4
 McGuire Institute,3,0,4
 Mediar Therapeutics,3,0,4
 "Nanjing RegeneCore Biotech Co., Ltd.",3,0,4
+Natureceuticals Sdn Bhd,3,4,4
 Newave Pharmaceutical Inc,3,1,4
 Nexira,3,0,4
 "Next Biomedical Co., Ltd.",3,0,4
@@ -923,7 +923,6 @@ Imugene Limited,2,0,5
 Innate Pharma,2,0,5
 Invibio Ltd,2,0,5
 IVIEW Therapeutics Inc.,2,0,5
-"Koya Medical, Inc.",2,0,5
 Mapi Pharma Ltd.,2,1,5
 Mastelli S.r.l,2,0,5
 "Medprin Regenerative Medical Technologies Co., Ltd.",2,4,5
@@ -948,7 +947,6 @@ Allarity Therapeutics,2,0,4
 Alvotech Swiss AG,2,2,4
 "Anhui Palo Alto Pharmaceuticals, Inc.",2,0,4
 "Anthos Therapeutics, Inc.",2,3,4
-"Arcturus Therapeutics, Inc.",2,1,4
 Ardelyx,2,3,4
 Aroa Biosurgery Limited,2,0,4
 "ARS Pharmaceuticals, Inc.",2,0,4
@@ -1025,6 +1023,7 @@ AnX Robotica Corp.,2,0,3
 Applied Food Sciences Inc.,2,0,3
 "Aqua Therapeutics, Inc.",2,0,3
 Arctic Therapeutics,2,0,3
+"Arcturus Therapeutics, Inc.",2,0,3
 "Arnatar Therapeutics, Inc.",2,0,3
 Artios Pharma Ltd,2,0,3
 "Artiva Biotherapeutics, Inc.",2,0,3
@@ -1102,6 +1101,7 @@ IRulya Therapeutics Inc.,2,0,3
 "Jetema Co., Ltd.",2,0,3
 "Kiora Pharmaceuticals, Inc.",2,0,3
 Koronis Biomedical Technologies,2,0,3
+"Koya Medical, Inc.",2,0,3
 Ksana Health,2,0,3
 "Kylonova (Xiamen) Biopharma co., LTD.",2,0,3
 L&C Bio,2,0,3
@@ -1961,7 +1961,6 @@ Hifas da Terra S.L.,1,0,5
 Neurent Medical,1,0,5
 Oculis,1,5,5
 Overture Life,1,0,5
-Pharmasoft,1,1,5
 PhytoHealth Corporation,1,1,5
 "Aadi Bioscience, Inc.",1,0,4
 "AiViva BioPharma, Inc.",1,0,4
@@ -2076,6 +2075,7 @@ Ostia Sciences,1,0,3
 "Perfect Lens, LLC",1,0,3
 PharmAbcine,1,0,3
 "PharmaNest, Inc",1,0,3
+Pharmasoft,1,1,3
 "Pliant Therapeutics, Inc.",1,0,3
 "Primo Biotechnology Co., Ltd",1,1,3
 Rapid Medical,1,0,3
@@ -5272,11 +5272,11 @@ Bitop AG,0,0,9
 "Hipra Scientific, S.L.U",0,3,9
 "Sarfez Pharmaceuticals, Inc.",0,4,9
 HighTide Therapeutics (Hong Kong) Limited,0,0,8
-Humanis Saglık Anonim Sirketi,0,0,8
 Jennerex Biotherapeutics,0,0,8
 KBP Biosciences,0,0,8
 AI Labs Group S.L,0,0,7
 "Church & Dwight Company, Inc.",0,0,7
+Humanis Saglık Anonim Sirketi,0,0,7
 "Mesoblast, Inc.",0,4,7
 Celularity Incorporated,0,0,6
 Nova Pneuma Inc.,0,0,6
@@ -5524,7 +5524,6 @@ Pharmassist Ltd,0,0,2
 "Pleuran, s.r.o.",0,0,2
 Poppins,0,0,2
 Pulmocide Ltd,0,1,2
-"Qpex Biopharma, Inc.",0,0,2
 Quantum Aesthetics Cosmetics,0,0,2
 Quince Therapeutics S.p.A.,0,2,2
 Radionetics Oncology,0,0,2
@@ -6026,7 +6025,6 @@ MedTrace Pharma A/S,0,1,1
 "Meiji China Investment Co.,Ltd",0,0,1
 MeiraGTx UK II Ltd,0,0,1
 "Meisch Temple Massager, Inc.",0,0,1
-"Melinta Therapeutics, LLC",0,0,1
 Memorises Bio,0,0,1
 Meta Platforms Technologies LLC,0,0,1
 Metabolics Pharma,0,0,1
@@ -6154,7 +6152,6 @@ photonamic GmbH & Co. KG,0,0,1
 "PhotoPharmics, Inc.",0,0,1
 Phynova Group Ltd,0,0,1
 "Pico Entech Co., Ltd.",0,0,1
-Pixacare,0,0,1
 Pneumacare Ltd,0,0,1
 PolarityTE,0,1,1
 Polisorb Joint Stock Company,0,1,1
@@ -6177,6 +6174,7 @@ PT Royal Medikalink Pharmalab,0,0,1
 "Q2i, LLC",0,0,1
 QL Biopharmaceutical Australia Pty Ltd,0,0,1
 "QOL Medical, LLC",0,0,1
+"Qpex Biopharma, Inc.",0,0,1
 "QSAM Therapeutics, Inc.",0,0,1
 Quantum Biopharma,0,0,1
 Quantum Surgical,0,0,1
@@ -6363,7 +6361,6 @@ Vivacelle Bio,0,1,1
 VIVARDIS,0,0,1
 Vivheart s.r.l.,0,0,1
 Vivoptim Solutions,0,0,1
-Vivoryon Therapeutics N.V.,0,0,1
 Vyne Therapeutics Inc.,0,0,1
 WAKEZ HEALTH TECH ECOSYSTEM SRL,0,0,1
 "WayBetter, Inc.",0,0,1
