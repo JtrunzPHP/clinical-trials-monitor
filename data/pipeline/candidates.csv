@@ -530,7 +530,6 @@ Nuritas Ltd,3,0,4
 OrbusNeich,3,0,4
 Orchard Therapeutics,3,2,4
 "Ossium Health, Inc.",3,0,4
-"Phathom Pharmaceuticals, Inc.",3,1,4
 "PRG Science & Technology Co., Ltd.",3,0,4
 "Priovant Therapeutics, Inc.",3,4,4
 Prokidney,3,1,4
@@ -768,6 +767,7 @@ Perspective Therapeutics,3,0,3
 Phanes Therapeutics,3,0,3
 PharmaBio Corporation,3,0,3
 PharmaEngine,3,0,3
+"Phathom Pharmaceuticals, Inc.",3,1,3
 "Precision BioSciences, Inc.",3,0,3
 ProVerum Medical,3,0,3
 "Providence Medical Technology, Inc.",3,0,3
@@ -2053,7 +2053,6 @@ Enterome,1,0,3
 Enyo Pharma,1,0,3
 Essity Hygiene and Health AB,1,0,3
 "Evidence-Based Practice Institute, Seattle, WA",1,0,3
-ExoRNA Bioscience,1,0,3
 FEMPHARMA Kft.,1,0,3
 GenieBiome Limited,1,0,3
 "Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",1,0,3
@@ -2140,7 +2139,6 @@ Alpha-9 Oncology USA Inc.,1,0,2
 AlphaMol Science Ltd. (Shanghai),1,0,2
 "Alpine Immune Sciences Inc, A Subsidiary of Vertex",1,1,2
 AltruBio Inc.,1,0,2
-AmacaThera Inc.,1,0,2
 Amber Therapeutics Ltd,1,0,2
 Ambu A/S,1,0,2
 Ambulanzpartner Soziotechnologie APST GmbH,1,0,2
@@ -2211,7 +2209,6 @@ Ciliatech,1,0,2
 "Clarity Health Technologies, Inc",1,0,2
 Clean Nutraceuticals,1,0,2
 ClearNote Health,1,0,2
-Clene Nanomedicine,1,0,2
 Codex Labs Corporation,1,0,2
 "Cofactor Genomics, Inc.",1,0,2
 "Conceptra Biosciences, LLC",1,1,2
@@ -2256,6 +2253,7 @@ Evidation Health,1,0,2
 Exai Bio Inc.,1,0,2
 Exegenesis Bio,1,0,2
 Exero Medical Ltd.,1,0,2
+ExoRNA Bioscience,1,0,2
 Eyesight Electronics,1,0,2
 Eyevensys,1,0,2
 F2G Ltd,1,1,2
@@ -2283,7 +2281,6 @@ Glyconics Ltd,1,0,2
 Graviton Bioscience Corporation,1,0,2
 "Gravity Medical Technology, INC",1,0,2
 "Grifols Biologicals, LLC",1,1,2
-"HanAll BioPharma Co., Ltd.",1,0,2
 "Hangzhou Grand Biologic Pharmaceutical, Inc.",1,0,2
 Harbinger Health,1,0,2
 "HB BioTech, LLC",1,0,2
@@ -2653,6 +2650,7 @@ Altoida,1,0,1
 Alucent Biomedical,1,0,1
 Alvogen Korea,1,1,1
 Alyssum Therapeutics,1,0,1
+AmacaThera Inc.,1,0,1
 Amal Therapeutics,1,0,1
 "Ambrx, Inc.",1,0,1
 American Gene Technologies International Inc.,1,0,1
@@ -3124,6 +3122,7 @@ CKD Bio Corporation,1,0,1
 Clariance,1,0,1
 Clearmind Medicine Inc.,1,0,1
 "Clement Therapeutics, Inc.",1,0,1
+Clene Nanomedicine,1,0,1
 Cleo Diagnostics Ltd,1,0,1
 CLINICA DE CARDIOLOGIE SFANTUL NICOLAE S.R.L.,1,0,1
 "Clinical Research Consultants, Inc.",1,0,1
@@ -3594,6 +3593,7 @@ Half Moon Medical,1,0,1
 Hallura Ltd.,1,0,1
 Hamilton Medical AG,1,0,1
 Hamlet Pharma AB,1,1,1
+"HanAll BioPharma Co., Ltd.",1,0,1
 "Hanger Institute for Clinical Research and Education, LLC",1,0,1
 "Hangzhou Dinovate Biotech Co., Ltd",1,0,1
 "Hangzhou Kangji Weijing Medical Robotics Co., Ltd.",1,0,1
@@ -5421,10 +5421,8 @@ Agyany Pharma LTD,0,0,2
 "Alachua Government Services, Inc.",0,1,2
 AM-Pharma,0,1,2
 "AMIpharm Co., Ltd.",0,1,2
-Amoneta Diagnostics SAS,0,0,2
 "Amphastar Pharmaceuticals, Inc.",0,2,2
 Amzell,0,1,2
-AnHorn Medicines Co. Ltd.,0,0,2
 Antengene Corporation,0,1,2
 Antiva Biosciences,0,0,2
 Arialys Therapeutics,0,0,2
@@ -5503,7 +5501,6 @@ INQUIS Clinical Research,0,0,2
 "ITF Research Pharma, S.L.U.",0,0,2
 JelikaLite LLC,0,0,2
 KBP Biosciences,0,0,2
-"Kezar Life Sciences, Inc.",0,0,2
 Kieron.Day,0,0,2
 Kranus Health GmbH,0,0,2
 Laura Feemster,0,0,2
@@ -5628,9 +5625,11 @@ Ambu Inc.,0,0,1
 "Amenity Health, Inc.",0,0,1
 AML,0,0,1
 "AMO Development, LLC",0,0,1
+Amoneta Diagnostics SAS,0,0,1
 Anaveon AG,0,0,1
 Ancilia Biosciences,0,0,1
 "AngioSafe, Inc.",0,0,1
+AnHorn Medicines Co. Ltd.,0,0,1
 Anjali Raja Beharelle,0,0,1
 Antido Therapeutics (Australia) Pty Ltd,0,0,1
 "Anumana, Inc.",0,0,1
@@ -5811,7 +5810,6 @@ Entera Bio Ltd.,0,0,1
 EP Plus Group Sdn Bhd,0,0,1
 "EQRx, Inc.",0,0,1
 "Equiti Food, LLC",0,0,1
-"Escient Pharmaceuticals, Inc",0,0,1
 "Essential Medical, Inc.",0,0,1
 "Essentialis, Inc.",0,0,1
 Ethris GmbH,0,0,1
@@ -5907,7 +5905,6 @@ Imperial Brands PLC,0,0,1
 Imvax,0,0,1
 Incendia Therapeutics,0,0,1
 Incisive Technologies Pty Ltd,0,0,1
-Indication Bioscience LLC,0,0,1
 Indivi AG,0,0,1
 INFINITT Healthcare,0,0,1
 Inflammatix,0,0,1
@@ -5958,6 +5955,7 @@ Kendal Nutricare Ltd,0,1,1
 Keryx Biopharmaceuticals,0,1,1
 Keuro MedTech,0,0,1
 Keystone OrthotropiX,0,0,1
+"Kezar Life Sciences, Inc.",0,0,1
 Kimberly-Clark Corporation,0,0,1
 Kineta Inc.,0,0,1
 Kinetic Performance S.L.,0,0,1
@@ -6156,7 +6154,6 @@ Persica Pharmaceuticals Ltd,0,0,1
 pfm medical gmbh,0,0,1
 PHARMAFINA,0,0,1
 Phio Pharmaceuticals Inc.,0,0,1
-Phonix Health,0,0,1
 photonamic GmbH & Co. KG,0,0,1
 "Photonica USA, LLC",0,0,1
 "PhotoPharmics, Inc.",0,0,1
@@ -6252,7 +6249,6 @@ Selecxine,0,0,1
 SERDA bv,0,0,1
 Sermonix Pharmaceuticals Inc.,0,0,1
 "Shandong Qilu Cell Therapy Engineering Technology Co., Ltd",0,0,1
-"Shandong Sibote Biotechnology Co., Ltd.",0,0,1
 "Shanghai iCELL Biotechnology Co., Ltd, Shanghai, China",0,0,1
 "Shanghai Kanda Biotechnology Co., Ltd.",0,0,1
 "Shanghai World Leader Pharmaceutical Co., Ltd.",0,0,1
@@ -6320,7 +6316,6 @@ Theragnostics Ltd,0,0,1
 Therapixel,0,0,1
 Theravance Biopharma,0,1,1
 "ThinkSono, Ltd.",0,0,1
-"Third Harmonic Bio, Inc.",0,0,1
 Tiamat Australia Pty Ltd,0,0,1
 "Tianjin Demax Medical Technology Co., Ltd",0,0,1
 Tissue Regenix Ltd,0,0,1
