@@ -116,7 +116,6 @@ Unilever R&D,5,0,7
 "Climb Bio, Inc.",5,0,6
 "D3 Bio (Wuxi) Co., Ltd",5,0,6
 "DiproBio (Shanghai) Co., Ltd.",5,0,6
-Eccogene,5,0,6
 "Ever Supreme Bio Technology Co., Ltd.",5,0,6
 "Hangzhou Dinova EP Technology Co., Ltd",5,0,6
 "Jade Biosciences, Inc.",5,1,6
@@ -126,6 +125,7 @@ Ribocure Pharmaceuticals AB,5,0,6
 "Beijing Konruns Pharmaceutical Co., Ltd.",5,1,5
 CellinCells,5,0,5
 Dyne Therapeutics,5,2,5
+Eccogene,5,0,5
 Enliven Therapeutics,5,1,5
 Fortvita Biologics (USA)Inc.,5,0,5
 "FutureGen Biopharmaceutical (Beijing) Co., Ltd",5,2,5
@@ -545,7 +545,6 @@ Qbtech AB,3,0,4
 Regor Pharmaceuticals Inc.,3,0,4
 RevBio,3,0,4
 "Rigerna Therapeutics Co., Ltd.; Rigerna Therapeutics (Beijing) Co., Ltd.",3,0,4
-"Risen (Suzhou) Pharma Tech Co., Ltd.",3,1,4
 "S.Biomedics Co., Ltd.",3,0,4
 Shanghai Hutchison Pharmaceuticals Limited,3,2,4
 "Shanghai Longwood Biopharmaceuticals Co., Ltd.",3,1,4
@@ -789,6 +788,7 @@ Resurge Therapeutics Inc.,3,0,3
 ReValve Solutions Inc.,3,0,3
 RHEACELL GmbH & Co. KG,3,3,3
 "Riboscience, LLC.",3,0,3
+"Risen (Suzhou) Pharma Tech Co., Ltd.",3,1,3
 RTI Surgical,3,0,3
 RxFunction Inc.,3,0,3
 Samyang Biopharmaceuticals Corporation,3,0,3
@@ -886,7 +886,6 @@ Aerin Medical,2,0,9
 "NuScience Medical Biologics, LLC",2,0,9
 Danone Global Research & Innovation Center,2,0,8
 GenSight Biologics,2,4,8
-Posit Science Corporation,2,0,8
 Revision Skincare,2,0,8
 "Shanghai Bovax Biotechnology Co., Ltd.",2,4,8
 Vedic Lifesciences Pvt. Ltd.,2,0,8
@@ -896,6 +895,7 @@ Cellution Biologics,2,0,7
 Fenix Innovation Group,2,3,7
 ITB-Med LLC,2,0,7
 "Lumosa Therapeutics Co., Ltd.",2,1,7
+Posit Science Corporation,2,0,7
 PureTech,2,1,7
 Sirnaomics,2,0,7
 "Vincentage Pharma Co., Ltd",2,1,7
@@ -936,7 +936,6 @@ Mastelli S.r.l,2,0,5
 Orphalan,2,1,5
 Prelude Therapeutics Incorporated,2,0,5
 Sangamo Therapeutics,2,0,5
-"Shattuck Labs, Inc.",2,0,5
 Standard Process Inc.,2,0,5
 Supira Medical,2,0,5
 Vichy Laboratoires,2,0,5
@@ -999,6 +998,7 @@ ReCode Therapeutics,2,0,4
 SCF Pharma,2,0,4
 Science Corporation,2,0,4
 Sebela Women's Health Inc.,2,2,4
+"Shattuck Labs, Inc.",2,0,4
 SOFIE,2,2,4
 Sparrow Pharmaceuticals,2,0,4
 Tcelltech Inc.,2,0,4
@@ -2007,7 +2007,6 @@ Omeros Corporation,1,0,4
 "Outlook Therapeutics, Inc.",1,4,4
 SafeHeal Inc,1,0,4
 Shaklee Corporation,1,0,4
-SIFI SpA,1,0,4
 Sinomed Neurovita Technology Inc.,1,0,4
 "Spectrum Pharmaceuticals, Inc",1,1,4
 Xemed LLC,1,0,4
@@ -2019,7 +2018,6 @@ Alzheon Inc.,1,2,3
 Amryt Pharma,1,1,3
 "AN2 Therapeutics, Inc",1,1,3
 "Applied Therapeutics, Inc.",1,3,3
-Apyx Medical,1,0,3
 "Arsenal Biosciences, Inc.",1,0,3
 Arthrosi Therapeutics,1,2,3
 "Artiva Biotherapeutics, Inc.",1,0,3
@@ -2101,6 +2099,7 @@ Sedana Medical,1,3,3
 Serum Life Science Europe GmbH,1,1,3
 Shanghai Life Science & Technology,1,0,3
 "Shanghai SIMR Biotechnology Co., Ltd.",1,0,3
+SIFI SpA,1,0,3
 "Sight Sciences, Inc.",1,0,3
 "SillaJen, Inc.",1,1,3
 Sionna Therapeutics Inc.,1,0,3
@@ -2154,6 +2153,7 @@ Angitia Biopharmaceuticals,1,1,2
 Angitia Incorporated Limited,1,0,2
 "Aperta Biosciences, LLC",1,0,2
 Aprea Therapeutics,1,0,2
+Apyx Medical,1,0,2
 "Aquea Health, Inc.",1,0,2
 Arga Medtech SA,1,0,2
 Argon Medical Devices,1,0,2
@@ -5458,7 +5458,6 @@ Bout Me Healing,0,0,2
 Braintree Laboratories,0,2,2
 "CairnSurgical, Inc.",0,0,2
 "Capsida Biotherapeutics, Inc.",0,0,2
-Cell to Cure ApS,0,0,2
 Cellese Inc.,0,0,2
 "Cisen Pharmaceutical CO., LTD.",0,0,2
 "Clarametyx Biosciences, Inc.",0,0,2
@@ -5473,7 +5472,6 @@ Dime Beauty Co.,0,0,2
 "Elidah, Inc.",0,0,2
 EndoStim Inc.,0,0,2
 EnnovaBio,0,0,2
-Enzene Biosciences Ltd.,0,1,2
 Epion Therapeutics,0,2,2
 Estetra,0,1,2
 Euclid Systems Corporation,0,0,2
@@ -5600,7 +5598,6 @@ Aclipse Two Inc.,0,0,1
 "Addinex Technologies, Inc.",0,0,1
 Adipeau Inc.,0,0,1
 "Advanced Cooling Therapy LLC, d/b/a Attune Medical",0,0,1
-Aesyra SA,0,0,1
 Afimmune,0,0,1
 "Agitated Solutions, Inc.",0,1,1
 Agomab Spain S.L.,0,0,1
@@ -5732,6 +5729,7 @@ Cantargia AB,0,0,1
 Capturin Distribution B.V.,0,0,1
 Cassiopea SpA,0,1,1
 Catalyst OrthoScience,0,0,1
+Cell to Cure ApS,0,0,1
 Cellerys AG,0,0,1
 CellTrans Inc.,0,1,1
 "Ceresti Health, Inc.",0,0,1
@@ -5817,6 +5815,7 @@ Elucid Bioimaging Inc.,0,0,1
 Ennogen Healthcare Limited,0,0,1
 Entera Bio Ltd.,0,0,1
 "Envision Diagnostics, Inc.",0,0,1
+Enzene Biosciences Ltd.,0,1,1
 EP Plus Group Sdn Bhd,0,0,1
 "EQRx, Inc.",0,0,1
 "Equiti Food, LLC",0,0,1
