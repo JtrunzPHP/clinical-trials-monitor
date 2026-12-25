@@ -175,7 +175,6 @@ CLASSYS Inc.,4,0,6
 Compass Therapeutics,4,1,6
 "GRIN Therapeutics, Inc.",4,1,6
 "Humacyte, Inc.",4,4,6
-"HUYABIO International, LLC.",4,1,6
 "Immorna Biotherapeutics, Inc.",4,0,6
 Kedrion S.p.A.,4,6,6
 MapLight Therapeutics,4,0,6
@@ -210,6 +209,7 @@ CMR Surgical Ltd,4,0,5
 "Criterium, Inc.",4,0,5
 "Endogenex, Inc.",4,0,5
 "EyePoint Pharmaceuticals, Inc.",4,4,5
+"HUYABIO International, LLC.",4,1,5
 "Imbioray (Hangzhou) Biomedicine Co., Ltd.",4,0,5
 Insud Pharma,4,2,5
 iOnctura,4,0,5
@@ -1049,7 +1049,6 @@ Centervue SpA,2,0,3
 Checkpoint Surgical Inc.,2,0,3
 Cho Pharma Inc.,2,0,3
 Ciliatech,2,0,3
-Clover Link,2,0,3
 "Cognito Therapeutics, Inc.",2,0,3
 Complement Therapeutics,2,0,3
 Compremium AG,2,0,3
@@ -1354,6 +1353,7 @@ City Therapeutics,2,0,2
 "Clarion Cells, Inc.",2,0,2
 "Clasp Therapeutics, Inc.",2,0,2
 ClinLogic LLC,2,0,2
+Clover Link,2,0,2
 CNBG-Virogin Biotech (Shanghai) Ltd.,2,0,2
 Cognita Labs LLC,2,0,2
 Conceivable Life Sciences,2,0,2
@@ -2109,7 +2109,6 @@ Synbiotic Health,1,0,3
 "SynerGene Therapeutics, Inc.",1,0,3
 "Synergic Medical Technologies, Inc.",1,0,3
 TCM Biotech International Corp.,1,1,3
-"Teikoku Pharma USA, Inc.",1,0,3
 Tetra Discovery Partners,1,3,3
 TherOx,1,0,3
 "Tvardi Therapeutics, Incorporated",1,0,3
@@ -2463,7 +2462,6 @@ SOTIO Biotech AG,1,0,2
 SPARK Biopharma,1,0,2
 SpotitEarly,1,0,2
 "SPR Therapeutics, Inc.",1,0,2
-Spruce Biosciences,1,1,2
 Stalicla SA,1,0,2
 STORM Therapeutics LTD,1,0,2
 Strand Therapeutics Inc.,1,0,2
@@ -2473,6 +2471,7 @@ SWIMS America Corp.,1,0,2
 Synbio Tech Inc.,1,0,2
 Synendos Therapeutics AG,1,0,2
 TCR2 Therapeutics,1,0,2
+"Teikoku Pharma USA, Inc.",1,0,2
 Tensive SRL,1,0,2
 Therakos LLC,1,0,2
 Theratechnologies,1,0,2
@@ -4894,6 +4893,7 @@ SPIRE Therapeutics Inc.,1,0,1
 "Spirovant Sciences, Inc.",1,0,1
 SpliSense Ltd.,1,0,1
 Spotlight Medical,1,0,1
+Spruce Biosciences,1,1,1
 Spryte Medical,1,0,1
 "Square2 Systems, Inc.",1,0,1
 Stability Biologics,1,0,1
@@ -5291,11 +5291,11 @@ Adium Pharma,0,0,20
 Alaunos Therapeutics,0,2,19
 "Biosplice Therapeutics, Inc.",0,6,12
 "Cellontech Co., Ltd.",0,1,11
-Vidacare Corporation,0,0,11
 Inozyme Pharma,0,2,10
 Bitop AG,0,0,9
 "Hipra Scientific, S.L.U",0,3,9
 "Sarfez Pharmaceuticals, Inc.",0,4,9
+Vidacare Corporation,0,0,9
 HighTide Therapeutics (Hong Kong) Limited,0,0,8
 Jennerex Biotherapeutics,0,0,8
 AI Labs Group S.L,0,0,7
@@ -5519,7 +5519,6 @@ Lung Bioengineering Inc.,0,0,2
 Max Zeller Soehne AG,0,0,2
 Medline Industries,0,0,2
 Medos International SARL,0,0,2
-"Meiji Seika Pharma Co., Ltd.",0,2,2
 Motric Bio,0,0,2
 MT Ortho s.r.l.,0,0,2
 Mycovia Pharmaceuticals Inc.,0,2,2
@@ -5637,7 +5636,6 @@ Ancilia Biosciences,0,0,1
 AnHorn Medicines Co. Ltd.,0,0,1
 Anjali Raja Beharelle,0,0,1
 Antido Therapeutics (Australia) Pty Ltd,0,0,1
-"Anumana, Inc.",0,0,1
 Aplos Medical,0,0,1
 Applied Cognition,0,0,1
 Applied Spectral Imaging Ltd.,0,0,1
@@ -5977,7 +5975,6 @@ Koios Care,0,0,1
 KOKO Medical Inc.,0,0,1
 KompanionCare SAS,0,0,1
 Kontigo Care AB,0,0,1
-"Korea Arlico Pharm. Co., Ltd",0,0,1
 Kynexis B.V.,0,0,1
 "Kyoto Drug Discovery and Development Co., Ltd.",0,0,1
 L.Molteni & C. dei F.lli Alitti-Soc. di Esercizio S.p.A.,0,0,1
@@ -6044,6 +6041,7 @@ Medtechtomarket Consulting Ltd,0,0,1
 MedTrace Pharma A/S,0,1,1
 "MEI Pharma, Inc.",0,0,1
 "Meiji China Investment Co.,Ltd",0,0,1
+"Meiji Seika Pharma Co., Ltd.",0,1,1
 MeiraGTx UK II Ltd,0,0,1
 "Meisch Temple Massager, Inc.",0,0,1
 Memorises Bio,0,0,1
