@@ -420,7 +420,6 @@ Blue Earth Diagnostics,3,0,5
 "Calyxo, Inc.",3,0,5
 "Conjupro Biotherapeutics, Inc.",3,0,5
 Croma-Pharma GmbH,3,1,5
-CytomX Therapeutics,3,0,5
 DBV Technologies,3,5,5
 Eilean Therapeutics,3,0,5
 Femasys Inc.,3,0,5
@@ -481,6 +480,7 @@ CivaTech Oncology,3,0,4
 "Claris Biotherapeutics, Inc.",3,0,4
 Cosmetique Active International,3,0,4
 CynosureLutronic,3,0,4
+CytomX Therapeutics,3,0,4
 Delcath Systems Inc.,3,2,4
 "Direct Biologics, LLC",3,1,4
 Dr. Falk Pharma GmbH,3,2,4
@@ -894,7 +894,6 @@ Biomea Fusion Inc.,2,0,7
 Cellution Biologics,2,0,7
 Fenix Innovation Group,2,3,7
 ITB-Med LLC,2,0,7
-"Lumosa Therapeutics Co., Ltd.",2,1,7
 Posit Science Corporation,2,0,7
 PureTech,2,1,7
 Sirnaomics,2,0,7
@@ -906,6 +905,7 @@ Ceragem Clinical Inc.,2,0,6
 "Danone Asia Pacific Holdings Pte, Ltd.",2,0,6
 DJO UK Ltd,2,0,6
 LimmaTech Biologics AG,2,0,6
+"Lumosa Therapeutics Co., Ltd.",2,1,6
 Moximed,2,0,6
 "Optos, PLC",2,0,6
 Philip Morris Products S.A.,2,0,6
@@ -944,7 +944,6 @@ Xintian Pharmaceutical,2,0,5
 Aelis Farma,2,0,4
 Allarity Therapeutics,2,0,4
 "Altimmune, Inc.",2,1,4
-Alvotech Swiss AG,2,2,4
 "Anhui Palo Alto Pharmaceuticals, Inc.",2,0,4
 "Anthos Therapeutics, Inc.",2,3,4
 Ardelyx,2,3,4
@@ -1017,6 +1016,7 @@ X4 Pharmaceuticals,2,2,4
 Adagene Inc,2,0,3
 AgelessRx,2,2,3
 "Alpha Biopharma (Jiangsu) Co., Ltd.",2,0,3
+Alvotech Swiss AG,2,1,3
 "Alzamend Neuro, Inc.",2,0,3
 "Ancora Heart, Inc.",2,0,3
 "Ankyra Therapeutics, Inc",2,0,3
@@ -1040,7 +1040,6 @@ Balt USA,2,0,3
 "Belite Bio, Inc",2,3,3
 Biocon Biologics UK PLC,2,0,3
 Bionime Corporation,2,0,3
-Bionoxx Inc.,2,0,3
 Bioteck S.p.A.,2,0,3
 BPGbio,2,0,3
 CEBIOTEX,2,0,3
@@ -1288,6 +1287,7 @@ Bioithas SL,2,0,2
 Biojiva LLC,2,1,2
 "Biomed Industries, Inc.",2,1,2
 Bionic Sight LLC,2,0,2
+Bionoxx Inc.,2,0,2
 BioPorto Diagnostics,2,0,2
 Bioretec Ltd.,2,0,2
 Biotech Healthcare Holding Gmbh,2,0,2
@@ -1979,7 +1979,6 @@ Bionos Biotech S.L.,1,0,4
 Bohus Biotech AB,1,0,4
 Brii Biosciences Limited,1,0,4
 Cali Pharmaceuticals LLC,1,3,4
-Carrick Therapeutics Limited,1,0,4
 Citryll BV,1,0,4
 Cognition Therapeutics,1,0,4
 Dragonfly Therapeutics,1,0,4
@@ -2028,6 +2027,7 @@ Biofrontera Inc.,1,2,3
 Biovico Sp. z o.o.,1,0,3
 BRIM Biotechnology Inc.,1,1,3
 Cardiol Therapeutics Inc.,1,2,3
+Carrick Therapeutics Limited,1,0,3
 Cellcolabs Clinical SPV Limited,1,1,3
 CellProthera,1,0,3
 Clinique Ovo,1,0,3
@@ -2097,7 +2097,6 @@ S&R Farmaceutici S.p.A.,1,0,3
 Scipher Medicine,1,0,3
 Sedana Medical,1,3,3
 Serum Life Science Europe GmbH,1,1,3
-Shanghai Life Science & Technology,1,0,3
 "Shanghai SIMR Biotechnology Co., Ltd.",1,0,3
 SIFI SpA,1,0,3
 "Sight Sciences, Inc.",1,0,3
@@ -2271,7 +2270,6 @@ Fit Minded,1,0,2
 Fore Biotherapeutics,1,0,2
 "Foresee Pharmaceuticals Co., Ltd.",1,1,2
 "ForQaly Medical (Shanghai) Co., Ltd",1,0,2
-Freenome Holdings Inc.,1,0,2
 Galecto Biotech AB,1,0,2
 Galmed Pharmaceuticals Ltd,1,0,2
 Gedea Biotech AB,1,0,2
@@ -2440,6 +2438,7 @@ Seppic,1,0,2
 "Shaanxi Giant Biotechnology Co., Ltd",1,0,2
 "Shandong Branden Med.Device Co.,Ltd",1,0,2
 "Shanghai HEP Pharmaceutical Co., Ltd.",1,1,2
+Shanghai Life Science & Technology,1,0,2
 "Shanghai Weihe Medical Laboratory Co., Ltd.",1,0,2
 "Shanghai Xitaili Biomedicine Technology co., Ltd.",1,0,2
 "Shenzhen Pulsecare Medical Technology Co., Ltd.",1,0,2
@@ -2473,7 +2472,6 @@ Synendos Therapeutics AG,1,0,2
 TCR2 Therapeutics,1,0,2
 "Teikoku Pharma USA, Inc.",1,0,2
 Tensive SRL,1,0,2
-Therakos LLC,1,0,2
 Theratechnologies,1,0,2
 Theravia,1,0,2
 Theriva Biologics SL,1,0,2
@@ -3489,6 +3487,7 @@ Fortis Medical Devices Limited,1,0,1
 Forward Therapeutics,1,0,1
 FoRx Therapeutics AG,1,0,1
 Fractyl Health Inc.,1,0,1
+Freenome Holdings Inc.,1,0,1
 Freiburger Medizintechnik GmbH,1,0,1
 "FrontAce Scientific Co., Ltd",1,0,1
 Fruithy Holdings Limited,1,0,1
@@ -5011,6 +5010,7 @@ TheiaNova Ltd.,1,0,1
 Thena Biotech S.r.l.,1,0,1
 "Theradaptive, Inc",1,0,1
 Theradex,1,0,1
+Therakos LLC,1,0,1
 Theralase® Technologies Inc.,1,0,1
 Theratocular Biotek Co.,1,0,1
 Theravectys S.A.,1,0,1
@@ -5473,7 +5473,6 @@ Dime Beauty Co.,0,0,2
 EndoStim Inc.,0,0,2
 EnnovaBio,0,0,2
 Epion Therapeutics,0,2,2
-Estetra,0,1,2
 Euclid Systems Corporation,0,0,2
 "Eucure (Beijing) Biopharma Co., Ltd",0,0,2
 ExCellThera inc.,0,0,2
@@ -5617,7 +5616,6 @@ Aleva Neurotherapeutics SA,0,0,1
 Alife Health,0,0,1
 "All Health, Inc.",0,0,1
 "Allay Therapeutics, Inc.",0,0,1
-"Allianthera (Suzhou) Biopharmaceuticals Co., Ltd.",0,0,1
 Alligator Bioscience AB,0,0,1
 "Alteogen, Inc.",0,0,1
 Altor BioScience,0,0,1
@@ -5779,7 +5777,6 @@ Cynata Therapeutics Limited,0,0,1
 "Cyrano Therapeutics, Inc.",0,0,1
 Cyto Therapeutics Pty Limited,0,0,1
 Cytoki Pharma,0,0,1
-Cytonics Corporation,0,0,1
 Cytovation AS,0,0,1
 "Dasan Pharmaceutical Co., Ltd.",0,0,1
 Davos Life Science Pte Ltd,0,0,1
@@ -5819,6 +5816,7 @@ EP Plus Group Sdn Bhd,0,0,1
 "Equiti Food, LLC",0,0,1
 "Essential Medical, Inc.",0,0,1
 "Essentialis, Inc.",0,0,1
+Estetra,0,0,1
 Ethris GmbH,0,0,1
 Etta Vita,0,0,1
 "Evaheart, Inc.",0,0,1
@@ -6020,7 +6018,6 @@ Manina Medtech,0,0,1
 "MapHabit, Inc.",0,0,1
 "MapKure, LLC",0,0,1
 Mapreg,0,0,1
-Maquet Cardiopulmonary GmbH,0,0,1
 Maquet Critical Care AB,0,0,1
 "Maruho Co., Ltd.",0,0,1
 Materna Medical,0,0,1
@@ -6217,7 +6214,6 @@ Respyr,0,0,1
 Restech Srl,0,0,1
 Revamp Holdings Inc.,0,0,1
 Revamp Medical Inc.,0,0,1
-Reveal Pharmaceuticals Inc.,0,0,1
 "ReveraGen BioPharma, Inc.",0,0,1
 Revlis Biotech Company Limited,0,0,1
 Revolo Biotherapeutics,0,0,1
