@@ -846,6 +846,7 @@ Teclison Ltd.,3,0,3
 "Tego Science, Inc.",3,1,3
 "Telios Pharma, Inc.",3,0,3
 Tessa Therapeutics,3,0,3
+The Bird and Be Co Inc,3,0,3
 "Tianjin ConjuStar Biologics Co., Ltd.",3,0,3
 TIPMED Medical Device Manufacturing Ltd. Co.,3,0,3
 "Tr1X, Inc.",3,0,3
@@ -1079,7 +1080,6 @@ Genelux Corporation,2,1,3
 "Glycomine, Inc.",2,1,3
 "Hangzhou Yirui Pharmaceutical Technology Co., Ltd",2,0,3
 Harrow Inc,2,1,3
-Helaina Inc.,2,0,3
 HiDO Technologies,2,0,3
 HitGen Inc.,2,0,3
 Hope Biosciences LLC,2,0,3
@@ -1583,7 +1583,6 @@ Les Laboratoires des Médicaments Stériles,2,0,2
 Life Detection Technologies,2,0,2
 Lindenhofgruppe AG,2,0,2
 "Lineage Cell Therapeutics, Inc.",2,0,2
-"Linnaeus Therapeutics, Inc.",2,1,2
 Lipogems International spa,2,1,2
 LOGEX,2,0,2
 "LTZ Therapeutics, Inc.",2,0,2
@@ -1694,7 +1693,6 @@ Origin Sciences,2,0,2
 "OrsoBio, Inc",2,0,2
 Oscotec Inc.,2,0,2
 Osheru Inc.,2,0,2
-Otto Bock France SNC,2,0,2
 "Owlet Baby Care, Inc.",2,0,2
 P+F Products + Features USA Inc.,2,0,2
 "PainTEQ, LLC",2,0,2
@@ -1850,7 +1848,6 @@ taVNS AB,2,0,2
 "Teal Health, Inc.",2,0,2
 "TECLens, Inc.",2,0,2
 "Tectonic Operating Company, Inc.",2,0,2
-The Bird and Be Co Inc,2,0,2
 The Collagen Co. - GLP-1 Users,2,0,2
 Theolytics Limited,2,0,2
 "Theranova, L.L.C.",2,0,2
@@ -1955,6 +1952,7 @@ USMARI Research & Innovation Centre,1,0,7
 "Aclaris Therapeutics, Inc.",1,0,6
 "Corium Innovations, Inc.",1,0,6
 Dragonboat Biopharmaceutical Company Limited,1,0,6
+Engrail Therapeutics INC,1,0,6
 Entia Ltd,1,0,6
 "Epizyme, Inc.",1,1,6
 Innodem Neurosciences,1,0,6
@@ -1973,6 +1971,7 @@ Hifas da Terra S.L.,1,0,5
 Nordic Biotic Sp. z o.o.,1,0,5
 Oculis,1,5,5
 Overture Life,1,0,5
+Shenzhen HighTide Biopharmaceutical Ltd.,1,3,5
 "Aadi Bioscience, Inc.",1,0,4
 "Abcuro, Inc.",1,3,4
 "AiViva BioPharma, Inc.",1,0,4
@@ -2060,6 +2059,7 @@ FEMPHARMA Kft.,1,0,3
 GenieBiome Limited,1,0,3
 "Gossamer Bio USA, Inc.",1,2,3
 "Green Valley (Shanghai) Pharmaceuticals Co., Ltd.",1,0,3
+Helaina Inc.,1,0,3
 Helsinn Healthcare SA,1,2,3
 Hoskinson Health and Wellness Clinic,1,0,3
 IceCure Medical Ltd.,1,0,3
@@ -2330,6 +2330,7 @@ Lexicon Pharmaceuticals,1,1,2
 Liberate Medical,1,0,2
 "Life Harmony Energies, Inc.",1,0,2
 Limbic Limited,1,0,2
+"Linnaeus Therapeutics, Inc.",1,1,2
 "Linshom Medical, Inc.",1,0,2
 Lipo-Sphere,1,0,2
 Lipocine Inc.,1,2,2
@@ -2388,6 +2389,7 @@ Oncoinvent Solutions AS,1,0,2
 Optinose US Inc.,1,2,2
 Orionis Biosciences Inc,1,0,2
 Oryzon Genomics S.A.,1,0,2
+Otto Bock France SNC,1,0,2
 "Outpace Bio, Inc.",1,0,2
 Pacla Medical Limited,1,0,2
 "Partner Therapeutics, Inc.",1,0,2
@@ -2505,7 +2507,6 @@ WSAUD A/S,1,0,2
 "Wuhan Optics Valley Vcanbiopharma Co., Ltd.",1,0,2
 "X9, Inc.",1,0,2
 "Zenchi, Inc.",1,0,2
-Zentrela Inc.,1,0,2
 "Zetagen Therapeutics, Inc",1,0,2
 ZSky Biotech Inc,1,0,2
 1Globe Health Institute,1,0,1
@@ -4816,7 +4817,6 @@ Sim&Cure,1,0,1
 Sinclair Pharmaceuticals Limited,1,0,1
 "SineuGene Therapeutics Co., Ltd.",1,0,1
 "Singlomics Biopharmaceuticals Zhuhai Co., Ltd.",1,0,1
-"Singula Health, Inc.",1,0,1
 "Singular Wings Medical Co., Ltd.",1,0,1
 Singulera Therapeutics Inc.,1,0,1
 SIPO Biotechnology Co. Ltd.,1,0,1
@@ -5316,7 +5316,6 @@ Nova Pneuma Inc.,0,0,6
 OmniSolutions Laboratory Holdings Limited,0,0,6
 "CalciMedica, Inc.",0,0,5
 Denovo Biopharma LLC,0,2,5
-Engrail Therapeutics INC,0,0,5
 Indivior Inc.,0,0,5
 "Inmune Bio, Inc.",0,1,5
 Intercept Pharmaceuticals,0,2,5
@@ -5339,7 +5338,7 @@ BioStem Technologies,0,0,4
 Carebot s.r.o.,0,0,4
 "Carmot Therapeutics, Inc.",0,0,4
 CID S.p.A.,0,0,4
-"Click Therapeutics, Inc.",0,2,4
+"Click Therapeutics, Inc.",0,1,4
 CureVac,0,0,4
 Dyson Operations Pte. Ltd.,0,0,4
 "EIT Pharma, Inc.",0,0,4
@@ -5352,7 +5351,6 @@ Neurovalens Ltd.,0,0,4
 Procter and Gamble,0,1,4
 Reckitt Benckiser Healthcare (UK) Limited,0,0,4
 Seikagaku Corporation,0,3,4
-Shenzhen HighTide Biopharmaceutical Ltd.,0,3,4
 "Solstice Neurosciences, LLC, a subsidiary of US WorldMeds, LLC",0,2,4
 "VistaGen Therapeutics, Inc.",0,2,4
 Yangtze River Pharmaceutical Group Jiangsu Zilong Pharmaceutical Co. Ltd,0,1,4
@@ -5584,6 +5582,7 @@ Vanarix SA,0,0,2
 WeNatal,0,0,2
 WW International Inc,0,0,2
 "Yangtze River Pharmaceutical Group Co., Ltd.",0,1,2
+Zentrela Inc.,0,0,2
 Zi Diligence Biocenter,0,0,2
 """Oncostar"" LLC",0,0,1
 3i Solutions,0,0,1
@@ -6287,6 +6286,7 @@ Silver Creek Pharmaceuticals,0,0,1
 Simon Williamson Clinic,0,0,1
 "SimpleC, LLC",0,0,1
 "Simply Plus Co., Ltd.",0,0,1
+"Singula Health, Inc.",0,0,1
 Sleep Cycle AB,0,0,1
 Sleepnet Corporation,0,0,1
 Smart Alfa Teknoloji San. ve Tic. A.S.,0,0,1
