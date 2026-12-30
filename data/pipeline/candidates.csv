@@ -15,9 +15,9 @@ Shanghai Mabgeek Biotech.Co.Ltd,11,7,12
 DualityBio Inc.,11,2,11
 Juventas Cell Therapy Ltd.,11,0,11
 "Ausper Biopharma Co., Ltd.",10,1,14
-"Beijing QL Biopharmaceutical Co.,Ltd",10,1,12
 "Beijing Tide Pharmaceutical Co., Ltd",10,2,12
 "Sichuan Huiyu Pharmaceutical Co., Ltd",10,0,12
+"Beijing QL Biopharmaceutical Co.,Ltd",10,1,11
 Hubei Bio-Pharmaceutical Industrial Technological Institute Inc.,10,0,10
 "Nanjing IASO Biotechnology Co., Ltd.",10,1,10
 Sinotau Pharmaceutical Group,9,5,13
@@ -1020,7 +1020,6 @@ Alvotech Swiss AG,2,1,3
 "Alzamend Neuro, Inc.",2,0,3
 "Ancora Heart, Inc.",2,0,3
 "Ankyra Therapeutics, Inc",2,0,3
-"AnnJi Pharmaceutical Co., Ltd.",2,1,3
 AnX Robotica Corp.,2,0,3
 Applied Food Sciences Inc.,2,0,3
 "Aqua Therapeutics, Inc.",2,0,3
@@ -1236,6 +1235,7 @@ Anaconda Biomed S.L.,2,0,2
 "Anbogen Therapeutics, Inc.",2,0,2
 Andromeda Surgical,2,0,2
 "Anika Therapeutics, Inc.",2,0,2
+"AnnJi Pharmaceutical Co., Ltd.",2,1,2
 Anthogyr,2,0,2
 Anwita Biosciences,2,0,2
 Aplagon Oy,2,0,2
@@ -2177,7 +2177,6 @@ Azalea Vision,1,0,2
 Azitra Inc.,1,0,2
 Barinthus Biotherapeutics,1,0,2
 "Basking Biosciences, Inc.",1,0,2
-Baylx Inc.,1,0,2
 Beacon Biosignals,1,0,2
 "Beijing Minhai Biotechnology Co., Ltd",1,2,2
 Beijing StarMab Biomed Technology Ltd,1,0,2
@@ -2837,6 +2836,7 @@ BariaTek Medical,1,0,1
 Batea Oncology,1,0,1
 "Baxis Pharmaceuticals, Inc.",1,1,1
 Baylink Biosciences (Jiangsu) Ltd.,1,0,1
+Baylx Inc.,1,0,1
 Baymatob Operations Pty Ltd,1,0,1
 Bazelet Nehushtan LtD.,1,0,1
 BCF Life Sciences,1,0,1
@@ -5636,7 +5636,6 @@ Ambu Inc.,0,0,1
 "Amenity Health, Inc.",0,0,1
 AML,0,0,1
 "AMO Development, LLC",0,0,1
-Amoneta Diagnostics SAS,0,0,1
 Anaveon AG,0,0,1
 Ancilia Biosciences,0,0,1
 "AngioSafe, Inc.",0,0,1
@@ -6240,7 +6239,6 @@ Richmond Pharmacology Limited,0,0,1
 Rigen Biotech,0,0,1
 Robert Bosch GmbH,0,0,1
 "Rock BioMedical, Inc.",0,0,1
-Rockfield Medical Devices,0,0,1
 Rose Pharma Inc,0,0,1
 RS Arastirma Egitim Danismanlik Ilac Sanayi Ticaret A.S.,0,0,1
 RS Oncology LLC,0,0,1
