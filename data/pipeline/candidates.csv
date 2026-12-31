@@ -382,7 +382,6 @@ Bonafide Health,3,0,8
 Carl Zeiss Meditec AG,3,0,8
 Distalmotion SA,3,0,8
 "HUINNO Co., Ltd",3,0,8
-Kenvue Brands LLC,3,1,8
 Philip Morris Products S.A.,3,0,8
 "SK Life Science, Inc.",3,5,8
 Adagio Medical,3,0,7
@@ -391,6 +390,7 @@ Agenus Inc.,3,1,7
 "Beijing Inno Medicine Co., Ltd.",3,0,7
 Cerus Corporation,3,2,7
 "K-Group, Beta, Inc., a wholly owned subsidiary of Zentalis Pharmaceuticals, Inc",3,1,7
+Kenvue Brands LLC,3,1,7
 Kyverna Therapeutics,3,1,7
 Latigo Biotherapeutics,3,1,7
 "Million Marker Wellness, Inc.",3,0,7
@@ -431,7 +431,6 @@ Femasys Inc.,3,0,5
 Glyance,3,0,5
 Heartstream US LLC,3,0,5
 Hofseth Biocare ASA,3,0,5
-Lo.Li.Pharma s.r.l,3,0,5
 Lohmann & Rauscher,3,0,5
 "Lumicell, Inc.",3,1,5
 Magnetic Tides,3,0,5
@@ -523,6 +522,7 @@ Jiangxi Qingfeng Pharmaceutical Co. Ltd.,3,3,4
 "Kylonova (Xiamen) Biopharma co., LTD.",3,0,4
 Laboratoires Gilbert,3,0,4
 "LigaChem Biosciences, Inc.",3,0,4
+Lo.Li.Pharma s.r.l,3,0,4
 "Lumen Bioscience, Inc.",3,1,4
 MarsiBionics,3,0,4
 McGuire Institute,3,0,4
@@ -544,7 +544,6 @@ Prokidney,3,1,4
 "Pulmovant, Inc.",3,1,4
 "Pulnovo Medical (Wuxi) Co., Ltd.",3,1,4
 Qbtech AB,3,0,4
-"Qurient Co., Ltd.",3,0,4
 "Rebiscan, Inc.",3,0,4
 "Regeneration Biomedical, Inc.",3,0,4
 "Regenexx, LLC",3,0,4
@@ -778,6 +777,7 @@ ProVerum Medical,3,0,3
 Quanta Medical,3,0,3
 Quanta Therapeutics,3,0,3
 Quell Therapeutics Limited,3,0,3
+"Qurient Co., Ltd.",3,0,3
 R3 Vascular Inc.,3,0,3
 "Rakuten Medical, Inc.",3,2,3
 Rapa Therapeutics LLC,3,1,3
@@ -882,13 +882,13 @@ Monopar Therapeutics,2,2,17
 "Guangzhou Bio-gene Technology Co., Ltd",2,0,13
 Nakhia Impex LLC,2,0,13
 Apsen Farmaceutica S.A.,2,6,12
-"Tanabe Pharma America, Inc.",2,3,10
 Aerin Medical,2,0,9
 "NuScience Medical Biologics, LLC",2,0,9
 Danone Global Research & Innovation Center,2,0,8
 GenSight Biologics,2,4,8
 Revision Skincare,2,0,8
 "Shanghai Bovax Biotechnology Co., Ltd.",2,4,8
+"Tanabe Pharma America, Inc.",2,2,8
 Vedic Lifesciences Pvt. Ltd.,2,0,8
 Applied Science & Performance Institute,2,0,7
 Biomea Fusion Inc.,2,0,7
@@ -944,7 +944,6 @@ Xintian Pharmaceutical,2,0,5
 Aelis Farma,2,0,4
 Allarity Therapeutics,2,0,4
 "Altimmune, Inc.",2,1,4
-"Anhui Palo Alto Pharmaceuticals, Inc.",2,0,4
 "Anthos Therapeutics, Inc.",2,3,4
 Ardelyx,2,3,4
 Aroa Biosurgery Limited,2,0,4
@@ -1019,6 +1018,7 @@ AgelessRx,2,2,3
 Alvotech Swiss AG,2,1,3
 "Alzamend Neuro, Inc.",2,0,3
 "Ancora Heart, Inc.",2,0,3
+"Anhui Palo Alto Pharmaceuticals, Inc.",2,0,3
 "Ankyra Therapeutics, Inc",2,0,3
 AnX Robotica Corp.,2,0,3
 Applied Food Sciences Inc.,2,0,3
@@ -2089,9 +2089,7 @@ NVT GmbH,1,0,3
 "Olipop, PBC",1,0,3
 Ostia Sciences,1,0,3
 "Perfect Lens, LLC",1,0,3
-PharmAbcine,1,0,3
 "PharmaNest, Inc",1,0,3
-Pharmasoft,1,1,3
 "Pliant Therapeutics, Inc.",1,0,3
 "Primo Biotechnology Co., Ltd",1,1,3
 Rapid Medical,1,0,3
@@ -2348,7 +2346,6 @@ MELISA Institute Genomics & Proteomics Research SpA,1,1,2
 Microbiotica Ltd,1,0,2
 "MindImmune Therapeutics, Inc.",1,0,2
 Minicircle,1,0,2
-MiNK Therapeutics,1,0,2
 Molecular Partners AG,1,0,2
 "Moleculin Biotech, Inc.",1,1,2
 MycoMedica Life Sciences PBC,1,0,2
@@ -2397,6 +2394,7 @@ Phagenesis Ltd.,1,0,2
 Phantom Neuro Inc.,1,0,2
 Pharmanex,1,0,2
 Pharmasaga Co. Ltd.,1,0,2
+Pharmasoft,1,0,2
 Pharmavite LLC,1,0,2
 Pheon Therapeutics,1,0,2
 Physio-Assist,1,0,2
@@ -4083,6 +4081,7 @@ Minerais SAS,1,0,1
 Minerva Biotechnologies Corporation,1,0,1
 Minerva Neurosciences,1,1,1
 "MingSight Pharmaceuticals, Inc",1,0,1
+MiNK Therapeutics,1,0,1
 Mintech Bio Ltd,1,0,1
 MipSalus Aps,1,0,1
 "Miracle Biomedical Co., Ltd.",1,0,1
@@ -4457,6 +4456,7 @@ PG Medical Systems Ltd.,1,0,1
 PGP Health,1,0,1
 Phagenix,1,0,1
 pharmaand GmbH,1,1,1
+PharmAbcine,1,0,1
 Pharmacyclics Switzerland GmbH,1,0,1
 PharmaIN,1,0,1
 "PharmaJet, Inc.",1,0,1
@@ -5512,7 +5512,6 @@ INQUIS Clinical Research,0,0,2
 "Intima Bioscience, Inc.",0,0,2
 "ITF Research Pharma, S.L.U.",0,0,2
 JelikaLite LLC,0,0,2
-KBP Biosciences,0,0,2
 Kieron.Day,0,0,2
 Kranus Health GmbH,0,0,2
 Laura Feemster,0,0,2
@@ -5543,7 +5542,6 @@ Osivax,0,0,2
 "Pathway Medtech, LLC.",0,0,2
 Perfect Care Distribution,0,0,2
 "Perfuse Therapeutics, Inc.",0,0,2
-Pharmassist Ltd,0,0,2
 "Pleuran, s.r.o.",0,0,2
 Poppins,0,0,2
 Pulmocide Ltd,0,1,2
@@ -6319,7 +6317,6 @@ Synergia Medical,0,0,1
 Syntis Bio,0,0,1
 Syqe Medical,0,0,1
 "T-ACE Medical Co., Ltd",0,0,1
-Tanabe Pharma GmbH,0,0,1
 Tangible Science,0,0,1
 Tarsier Pharma,0,1,1
 "Techcyte, Inc.",0,0,1
