@@ -888,7 +888,6 @@ Danone Global Research & Innovation Center,2,0,8
 GenSight Biologics,2,4,8
 Revision Skincare,2,0,8
 "Shanghai Bovax Biotechnology Co., Ltd.",2,4,8
-"Tanabe Pharma America, Inc.",2,2,8
 Vedic Lifesciences Pvt. Ltd.,2,0,8
 Applied Science & Performance Institute,2,0,7
 Biomea Fusion Inc.,2,0,7
@@ -938,6 +937,7 @@ Prelude Therapeutics Incorporated,2,0,5
 Sangamo Therapeutics,2,0,5
 Standard Process Inc.,2,0,5
 Supira Medical,2,0,5
+"Tanabe Pharma America, Inc.",2,2,5
 Vichy Laboratoires,2,0,5
 "XBiotech, Inc.",2,0,5
 Xintian Pharmaceutical,2,0,5
@@ -1126,7 +1126,6 @@ NEUROPHET,2,0,3
 "NiKang Therapeutics, Inc.",2,0,3
 Noema Pharma AG,2,1,3
 NovaResp Technologies Inc,2,0,3
-NPO Petrovax,2,1,3
 "Nutrition 21, Inc.",2,0,3
 Op-T LLC,2,0,3
 "OPKO Health, Inc.",2,0,3
@@ -1674,6 +1673,7 @@ NovaGo Therapeutics AG,2,0,2
 "Novatim Immune Therapeutics (Zhejiang) Co., Ltd.",2,0,2
 "Novelty Nobility, Inc.",2,0,2
 Novonesis,2,0,2
+NPO Petrovax,2,1,2
 "Nu Eyne Co., Ltd.",2,0,2
 "Nuvaira, Inc.",2,0,2
 Nuvascular Inc,2,0,2
@@ -1952,7 +1952,6 @@ USMARI Research & Innovation Centre,1,0,7
 "Aclaris Therapeutics, Inc.",1,0,6
 "Corium Innovations, Inc.",1,0,6
 Dragonboat Biopharmaceutical Company Limited,1,0,6
-Engrail Therapeutics INC,1,0,6
 Entia Ltd,1,0,6
 "Epizyme, Inc.",1,1,6
 Innodem Neurosciences,1,0,6
@@ -1966,6 +1965,7 @@ Achieve Life Sciences,1,4,5
 Brii Biosciences Limited,1,0,5
 CAGE Bio Inc.,1,0,5
 Emalex Biosciences Inc.,1,2,5
+Engrail Therapeutics INC,1,0,5
 Hifas da Terra S.L.,1,0,5
 "Kashiv BioSciences, LLC",1,0,5
 Nordic Biotic Sp. z o.o.,1,0,5
@@ -2099,7 +2099,6 @@ S&R Farmaceutici S.p.A.,1,0,3
 Scipher Medicine,1,0,3
 Sedana Medical,1,3,3
 Serum Life Science Europe GmbH,1,1,3
-"Shanghai SIMR Biotechnology Co., Ltd.",1,0,3
 SIFI SpA,1,0,3
 "Sight Sciences, Inc.",1,0,3
 "SillaJen, Inc.",1,1,3
@@ -2441,6 +2440,7 @@ Seppic,1,0,2
 "Shandong Branden Med.Device Co.,Ltd",1,0,2
 "Shanghai HEP Pharmaceutical Co., Ltd.",1,1,2
 Shanghai Life Science & Technology,1,0,2
+"Shanghai SIMR Biotechnology Co., Ltd.",1,0,2
 "Shanghai Weihe Medical Laboratory Co., Ltd.",1,0,2
 "Shanghai Xitaili Biomedicine Technology co., Ltd.",1,0,2
 "Shenzhen Pulsecare Medical Technology Co., Ltd.",1,0,2
@@ -5616,7 +5616,6 @@ Aisthesis Medical P.C.,0,0,1
 Akaza Bioscience Ltd,0,0,1
 "Akita Biosciences, Inc.",0,0,1
 AL-S Pharma,0,0,1
-Alar Pharmaceuticals Inc.,0,0,1
 Albireo,0,0,1
 Aleva Neurotherapeutics SA,0,0,1
 "Algiamed Technologies USA, Inc.",0,0,1
@@ -5795,7 +5794,6 @@ DESKi,0,0,1
 Diamond Therapeutics Inc.,0,0,1
 Diana SAS,0,0,1
 Diasome Pharmaceuticals,0,0,1
-Dilemma Solutions S.L.,0,0,1
 DMF Medical Incorporated,0,0,1
 Domain Therapeutics SA,0,0,1
 Dong-A Pharmaceutical,0,0,1
